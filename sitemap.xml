@@ -1,92 +1,100 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://entresabios.com/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/cavalo/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/circo/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/a-sombra-jung/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/agricultor-e-o-cavalo/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/anel-de-giges/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/arvore-inutil/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/barco-vazio/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/bom-samaritano/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/cachorro-amarrado-carroca/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/caixa-de-pandora/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/carruagem-da-mente/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/cigarra-e-a-formiga/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/davi-e-golias/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/dois-monges-e-a-mulher/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/elefante-no-escuro/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/filho-prodigo/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/flecha-envenenada/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/grande-inquisidor/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/icaro/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/jornada-do-heroi/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/kisa-gotami/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/mito-da-caverna/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://entresabios.com/assets/contos/alegoria-da-caverna-piloto.webp</image:loc>
       <image:caption>Ilustração editorial da Alegoria da Caverna de Platão.</image:caption>
@@ -94,250 +102,542 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/mito-de-er/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/mito-de-narciso/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/morte-de-ivan-ilitch/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/nachiketa-e-yama/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/nasrudin-chave/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/navio-de-teseu/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/o-espelho-machado/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/onde-estamos-verdadeiramente/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/os-talentos/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/patinho-feio/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/prometeu/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/serpente-e-o-campones/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/sisifo/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/sonho-da-borboleta/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/taca-quebrada/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/xicara-de-cha/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/encontro/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/buda-e-o-apego/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/chogyam-trungpa-e-o-ego/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/dostoievski-e-a-culpa/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/jung-e-a-sombra/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/kabir-e-a-busca/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/khalil-gibran-e-o-amor/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/krishnamurti-e-o-medo/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/marco-aurelio-e-a-ansiedade/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/nietzsche-e-a-falta-de-proposito/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/nisargadatta-maharaj-e-a-identidade/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/rumi-e-a-solidao/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/ensaios/tilopa-e-a-identidade/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/agostinho-as-peras/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/alvaro-de-campos-tabacaria/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/andersen-a-roupa-nova-do-imperador/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/aristoteles-riso-e-raiva/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/buda-a-jangada/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/buda-insulto-e-recusa/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/buda-o-espelho-de-rahula/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/buda-o-jovem-e-os-hinos/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/buda-um-graveto-cai/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/buda-uma-noite-bem-vivida/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/camoes-sete-anos-de-pastor/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/dickens-grandes-esperancas/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/dom-quixote-a-bacia/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/dostoievski-o-cha-de-liza/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/du-bois-dupla-consciencia/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/du-fu-vista-na-primavera/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/eclesiastes-o-trabalho/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/emily-dickinson-a-alma-escolhe/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/emily-dickinson-a-espera/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/epicteto-o-musico/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/fernando-pessoa-pobre-velha-musica/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/florbela-espanca-lagrimas-ocultas/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/george-eliot-middlemarch/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/gogol-o-capote/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/goncalves-dias-cancao-do-exilio/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/grimm-o-rapaz-que-queria-sentir-medo/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/homero-ajax-e-aquiles/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/homero-priamo-e-aquiles/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/issa-mundo-de-orvalho/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/jane-austen-orgulho-e-preconceito/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/jane-austen-persuasao/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/jane-austen-razao-e-sensibilidade/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/jane-eyre-dois-retratos/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/kafka-diante-da-lei/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/katherine-mansfield-miss-brill/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/khemaka-o-cheiro-do-pano/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/lewis-carroll-a-cancao-do-cavaleiro/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/li-bai-noite-quieta/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/machado-de-assis-a-carolina/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/machado-de-assis-a-cartomante/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/machado-de-assis-dom-casmurro/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/machado-de-assis-o-enfermeiro/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/machado-de-assis-o-espelho/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/machado-de-assis-um-homem-celebre/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/marco-aurelio-a-videira/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/mary-shelley-frankenstein/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/montaigne-do-medo/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/montaigne-pinto-a-passagem/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/nachiketa-o-primeiro-pedido/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/o-henry-o-presente-dos-magos/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/platao-menon-raia-eletrica/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/platao-o-banquete-as-metades/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/proust-a-botina/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/proust-o-beijo-de-boa-noite/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/robinson-crusoe-a-pegada/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/rousseau-a-fita/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/seneca-a-mesma-corrente/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/shakespeare-hamlet-oracao-de-claudio/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/shakespeare-rei-joao-constanca/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/shakespeare-soneto-130/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/tagore-gitanjali-cancao/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/tchekhov-angustia/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/thoreau-solidao-em-walden/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/tolstoi-tres-perguntas/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/verlaine-chora-no-meu-coracao/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/victor-hugo-jean-valjean-e-a-moeda/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/whitman-o-carvalho/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/william-blake-a-arvore-venenosa/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/wordsworth-somos-sete/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/leituras/zhuangzi-sombra-e-penumbra/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/mares/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/carl-jung/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/chogyam-trungpa/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/clarice-lispector/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/dostoievski/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/epicteto/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/fernando-pessoa/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/jiddu-krishnamurti/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/lao-tse/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/marco-aurelio/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/nietzsche/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/nisargadatta-maharaj/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/platao/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/rumi/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/schopenhauer/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/seneca/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/socrates/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/privacidade/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/amor/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/ansiedade/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/autoconhecimento/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/confusao/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/culpa/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/esperanca/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/falta-de-proposito/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/inseguranca/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/luto/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/medo/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/raiva/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/saudade/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/solidao/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/tristeza/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sobre/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

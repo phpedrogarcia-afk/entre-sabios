@@ -1,0 +1,44 @@
+.es-acervo .seo-card{width:min(90%,44rem);margin:clamp(1.6rem,6vw,5rem) auto}
+.es-acervo .seo-card.essays-index{width:var(--medida)}
+.es-acervo .seo-card.essays-index>h1,.es-acervo .essays-index>.seo-lead{max-width:45rem}
+.seo-breadcrumb{font:.93rem/1.65 DM,sans-serif;color:var(--nevoa);margin:0 0 1.6rem}
+.seo-breadcrumb span[aria-hidden]{color:#856a47;margin:0 .24rem}
+.es-acervo :is(h1,h2){line-height:1.13;text-wrap:balance}
+.es-acervo .seo-lead{font:clamp(1.1rem,2vw,1.34rem)/1.6 DM,sans-serif;color:var(--nevoa);margin:1rem 0 1.6rem}
+.es-acervo section{margin:2.5rem 0 0}
+.es-acervo article h2{font:clamp(1.6rem,3vw,2.1rem)/1.14 Fraunces,Georgia,serif;letter-spacing:-.03em;color:var(--pinheiro);text-transform:none;margin:1.75em 0 .65em}
+.es-acervo section p,.es-acervo li{font:clamp(1.1rem,1.45vw,1.24rem)/1.77 Lora,Georgia,serif;margin:1em 0}
+.es-acervo ul{padding-left:1.4rem}
+.es-acervo :is(.seo-byline,.seo-meta,.essay-meta,.essay-kicker,.essay-section-label,.essay-editorial-note,.essay-back-link,.essay-sources li){color:var(--nevoa);font:1rem/1.55 DM,sans-serif;margin:.85rem 0}
+.es-acervo .seo-meta,.essay-meta{display:grid;gap:.45rem;border-top:1px solid var(--linha);padding-top:1rem}
+.es-acervo .seo-meta span{display:block}
+.es-acervo img.essay-hero,.seo-tale-image img{display:block;width:100%;height:auto;border-radius:3px}
+.es-acervo .seo-tale-image,.essay-hero{margin:2rem auto}
+.es-acervo .essay-body{margin-top:2rem}
+.es-acervo :is(blockquote,.seo-question){padding:.3rem 0 .3rem 1.5rem;margin:1.75rem 0;border-left:2px solid var(--barro)}
+.es-acervo blockquote p{margin:0;white-space:pre-line}
+.es-acervo blockquote footer{display:block;border:none;width:auto;padding:.7rem 0 0;color:var(--nevoa)}
+.es-acervo :is(.seo-pills,.seo-tags){display:flex;flex-wrap:wrap;gap:.55rem}
+.es-acervo :is(.seo-pill,.seo-tags span){display:inline-flex;align-items:center;font:.98rem/1.45 DM,sans-serif;padding:.5rem .95rem;border:1px solid #c7bca2;border-radius:1.65rem}
+.es-acervo .seo-pill{min-height:44px;color:#74361f;text-decoration:none}
+.es-acervo .seo-pill:hover{background:#f1e7cf}
+.es-acervo .seo-cta{border-top:1px solid var(--linha);margin:2rem 0 0;padding:1.5rem 0 0}
+.es-acervo .seo-cta h2{margin:.25rem 0}
+.es-acervo .seo-cta p{font:1.08rem/1.6 DM,sans-serif}
+.es-acervo .seo-button{display:inline-block;border-radius:2rem;color:var(--fundo);background:var(--pinheiro);padding:.8rem 1.3rem;text-decoration:none}
+.es-acervo .seo-button:hover{text-decoration:underline}
+.es-acervo .essays-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem 2rem}
+.es-acervo .essay-card{margin:0;padding:1.3rem 0;width:100%;border-top:1px solid var(--linha)}
+.es-acervo .essay-card h2{margin:.3rem 0 .55rem;font-size:1.66rem}
+.es-acervo .essay-card h2 a{color:var(--pinheiro);text-decoration:none}
+.es-acervo .essay-card h2 a:hover{text-decoration:underline}
+.es-acervo .essay-card .essay-meta{display:flex;gap:.2rem .8rem;flex-wrap:wrap;border:0;font-size:.93rem;padding:0}
+.es-acervo .essay-kicker,.es-acervo .essay-section-label{color:var(--barro);letter-spacing:.04em}
+.es-acervo .essay-card p{margin:.25rem 0;font:1.07rem/1.55 DM,sans-serif}
+.es-acervo footer.es-rodape{justify-content:flex-start;gap:0 1.6rem}
+.es-rodape a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:42rem){
+  .es-acervo header nav{padding:.7rem 0;column-gap:1.2rem;row-gap:0}
+  .es-acervo nav .marca{flex-basis:100%;padding-top:0}
+  .es-acervo header nav a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem 0}
+}

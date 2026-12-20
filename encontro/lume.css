@@ -1,0 +1,61 @@
+.lume{position:fixed;inset:0;z-index:25;pointer-events:none;width:100%;height:100%}
+body:not(.lendo) main{background:radial-gradient(ellipse at right top,#f8dda84d,transparent 49%),linear-gradient(90deg,#bf8e4e10,transparent 7%);min-height:100vh}
+#inicio h1 em{color:#984218}
+#lista button{border-color:#cdbd9e;border-radius:24px 6px 6px 24px;background:#fffcf55e;padding-inline:14px}
+#lista button:nth-child(even){border-radius:6px 24px 24px 6px}
+#lista button:enabled:hover{border-color:#975e22}
+#lista button[aria-pressed=true]{background:#f9e4b6;border-color:#986028}
+#lista button.principal,#inicio .forte:enabled,.resultado .forte{background:radial-gradient(ellipse at bottom right,#356756,transparent 75%),#093b37;color:#fff9eb;border-color:#164538}
+#lista button[aria-pressed=true] svg{filter:drop-shadow(0 0 5px #ffb836aa)}
+#lista button b{color:inherit;font-variant-numeric:tabular-nums}
+#leitura blockquote{margin-top:18px}
+#leitura blockquote:before{content:"";display:block;margin:0 0 22px;width:76px;height:9px;background:radial-gradient(circle at center,#be7526 2px,transparent 3px),linear-gradient(90deg,#c6964f 39%,transparent 39% 61%,#c6964f 61%) center/100% 1px no-repeat}
+#leitura .verso,.obra{margin:24px 0;padding:18px 0;border:0;border-block:1px solid #d5c095}
+#leitura .verso summary,.obra a{color:#844015;font:italic 22px/1.33 F}
+#leitura .verso summary+small{margin-top:24px}
+#leitura .verso p{white-space:pre-line;font:clamp(19px,1.55vw,24px)/1.62 L;margin:18px 0}
+.verso footer{font:15px/1.55 D;color:#565344}
+.obra{border-bottom:0;margin-bottom:5px}.obra a{display:block;text-decoration-thickness:1px}
+#leitura details:not(.verso)>p{font:18px/1.66 L}
+#leitura .acoes{gap:12px}
+@media(max-width:760px){
+ #lista button{padding-inline:9px}
+ #lista button b{position:static;margin-left:auto;font-size:12px}
+ #lista button:nth-child(7),#lista button:nth-child(14){grid-column:1/-1}
+ #lista button:nth-child(7) svg,#lista button:nth-child(14) svg{display:block}
+ #lista button:nth-child(n){border-radius:8px}
+ #inicio #lista button:nth-child(7){font-size:16px}
+ #inicio .base{position:sticky;bottom:0;padding-bottom:max(9px,env(safe-area-inset-bottom));background:linear-gradient(#fcf7eaf5,#fcf7ea 50%)}
+ #inicio #lista button{scroll-margin-block:112px}
+ #leitura .acoes a{padding-block:10px}
+ #leitura .verso p{font-size:18px}
+}
+@media(max-width:370px){#lista button{padding-inline:6px}#lista button b{font-size:10px}#lista button{gap:3px}}
+@media(max-height:510px){#inicio .base{position:static}}
+@media(max-width:760px){.resultado aside{height:clamp(130px,39vw,182px);background-position:center 56%}}
+@media(max-width:350px){#lista button{font-size:14px}#lista button b{position:absolute;right:5px;top:2px}}
+.rainha h1{font-size:clamp(40px,4vw,69px);max-width:13em;text-wrap:balance}
+#leitura .rainha blockquote{font:clamp(19px,1.57vw,25px)/1.65 L;letter-spacing:0}
+#leitura .rainha .relato:before,#leitura .rainha .versos:before{display:none}
+.espelho{display:block;color:#ac6d32;width:155px;height:28px;margin:44px auto}
+#leitura .rainha .versos{font:italic clamp(23px,2vw,32px)/1.5 F;color:#174b3d;padding:1.1em 0;border-block:1px solid #d7bf97}
+.rainha .nota{margin:1em 0 2em}
+#leitura details a+a{display:block;margin-top:16px}
+
+#leitura .pagina .margemCarta{border-left:2px solid #b57646;padding-left:1em;line-height:1.65}
+#leitura .pagina .relato{margin-top:0}#leitura .pagina .longo{overflow-wrap:anywhere}
+
+#leitura .pagina .situacao,#leitura .depois p{font:clamp(18px,1.3vw,21px)/1.6 L;color:#393d35;text-wrap:pretty;margin:1.3em 0}
+#leitura .pagina .credito,#leitura .depois small{letter-spacing:.08em;line-height:1.55;font-size:12px;color:#704326;overflow-wrap:anywhere}
+#leitura .pagina .credito{margin-top:2.4em}
+#leitura .pagina .frase{font:clamp(26px,2.3vw,38px)/1.45 F;text-wrap:pretty}
+#leitura .depois{border-top:1px solid #c6ad80;padding:1.6em 0 .4em;margin-top:2.5em}
+#leitura .depois p{margin-top:.6em}
+#leitura .pagina h1{overflow-wrap:anywhere}
+
+#leitura .pagina .poema{white-space:pre-line;font:clamp(20px,5.65vw,35px)/1.6 F;text-align:left;width:fit-content;max-width:100%;margin:1.2em auto 2em;letter-spacing:0}
+
+#inicio #lista button:nth-child(7){grid-column:1/-1;order:0;border-radius:16px}
+#inicio #lista button:last-child{font-size:clamp(14px,3.95vw,17px);overflow-wrap:anywhere;line-height:1.2}
+#inicio #lista button:last-child svg{flex-shrink:0}
+@media(max-width:420px){#inicio #lista button:last-child svg{display:none}}

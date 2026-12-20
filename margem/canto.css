@@ -1,0 +1,74 @@
+.oitava article{min-width:0;width:100%;padding-block:7vh}
+.oitava .latim,.oitava .citacao{font:italic 1.25em/1.3 L,serif;color:#924122}
+.oitava .citacao{margin:1.4em 0}
+.oitava .latim{font-size:clamp(24px,2.1vw,38px)}
+.oitava small{font:16px/2 D}
+.oitava nav{margin-top:2em;gap:1em 2em;flex-wrap:wrap;font:16px/1.5 D}
+.oitava nav em{font:24px/1.4 L}
+.oitava nav a{text-decoration:none}
+.oitava nav a:hover{text-decoration:underline}
+.manha{background:#f9e7c5}
+.pauta,.refrão{text-align:center;margin:1.6em 0;padding:1.3em .3em;border-block:1px solid #b47b50}
+.pauta{background:radial-gradient(ellipse at 50% 150%,#206060,transparent 72%),#0b2536;color:#f8ddb0;border-radius:6px;border:0}
+.pauta .latim,.pauta button,.pauta button:hover{color:#ffe5ac}
+.pauta button{margin:0;font-size:16px}
+.pauta button:hover{background:#ffffff16}
+.pauta button:focus-visible{outline-color:white}
+.estado{display:block;font:14px/1.4 D}
+.estado:not(:empty){margin-top:.7em}
+.notas{display:grid;grid-template-columns:repeat(4,1fr 1.55fr);margin:1em 3% 1.35em;font:19px/1.25 L;background:repeating-linear-gradient(transparent 0 9px,#ead8b336 9px 10px) top/100% 50px no-repeat}
+.notas span{position:relative;padding-top:60px}
+.notas span:before{content:"";position:absolute;top:calc(45px - var(--h)*4.3px);width:8px;height:8px;border-radius:6px;background:currentColor;left:50%;transform:translateX(-50%)}
+.notas span:nth-child(even):before{width:16px}
+.notas span.acesa{color:#fff}
+.acesa:before{box-shadow:0 0 7px 3px #ffcb74,0 0 25px 8px #ff940b}
+@media(max-width:740px),(max-aspect-ratio:4/5){.oitava article{padding-block:2rem 4rem}.pauta{margin:1em 0}}
+
+.doce{background:#fff5dc}
+.doce figure{background:#14223a}
+.doce figure img{--f:48%;display:block;height:86%;object-position:48% 56%}
+.marfim{position:absolute;bottom:0;width:100%;height:14%;background:repeating-linear-gradient(90deg,transparent 0 6.75%,#3b221a 6.75% 7.142857%),linear-gradient(#a85e31,#e8ad65 15%,#ffeabb 78%,#efc98b 94%,#552218 95%);box-shadow:0 -7px 0 #591b11,0 -20px 40px #3611076b}
+.marfim:after{content:"";display:block;height:65%;background:linear-gradient(to right,transparent 0 10%,#211825 10% 18%,transparent 18% 25%,#211825 25% 33%,transparent 33% 53%,#211825 53% 61%,transparent 61% 68%,#211825 68% 76%,transparent 76% 82%,#211825 82% 90%,transparent 90%) 0 0/50% 100%;filter:drop-shadow(2px 5px 2px #6d391688)}
+.doce article{min-width:0;padding-block:8vh}
+.doce h2{margin-bottom:.35em}
+.doce h3{display:flex;flex-wrap:wrap;gap:.65em;align-items:baseline;margin:3.2em 0 1.2em;color:#984322;font:14px/1.45 D;letter-spacing:.14em}
+.doce h3 span{letter-spacing:0;font:italic 1.65em/1.24 L,serif}
+.doce .releitura,.doce .toada,.semSom{font:italic 1.19em/1.5 L,serif;color:#88351d}
+.doce .toada{margin:1.3em auto;width:fit-content}
+.semSom{margin:2em 0;text-align:center}
+.semSom:after{content:"";display:block;margin:1.8em auto;width:90%;height:45px;background:repeating-linear-gradient(#96644699 0 1px,transparent 1px 11px);border-inline:1px solid #96644699}
+.fontesDoce{display:grid;gap:.6em}
+.doce .outra{font:16px/1.6 D;margin:3em 0 0}
+.doce .outra em{font:italic 1.7em/1.6 L}
+@media(max-width:740px),(max-aspect-ratio:4/5){.doce figure img{height:34vh;object-position:50% 56%}.doce figure{padding-bottom:6vh}.doce article{padding-block:2rem 4rem}}
+
+.leme{background:#fff5df}
+.leme article{width:100%;min-width:0;padding-block:8vh}
+.leme figure img{object-position:51% 31%}
+.leme h2{margin-bottom:.35em}
+.leme h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:.7em;margin:2.6em 0 1.25em;font:15px/1.4 D;letter-spacing:.14em;color:#934326}
+.leme h3 span{font:italic 1.8em/1.25 L,serif;letter-spacing:0}
+.leme .entre{font: .85em/1.65 D;color:#224862;padding-left:1em;border-left:2px solid #a8bcc3;margin:1.65em 0}
+.leme .assinatura{margin-bottom:2em}
+@media(max-width:740px),(max-aspect-ratio:4/5){.leme figure img{aspect-ratio:1.32}.leme article{padding-block:2rem 4rem}}
+@media(max-width:440px){#livro:has(.leme) #nome{white-space:normal;font-size:14px;line-height:1.1;text-wrap:balance}}
+
+.serpente figure img{display:block;object-position:50% 43%}
+@media(max-width:740px),(max-aspect-ratio:1/1){
+ .serpente.livro{display:block}
+ .serpente figure{height:auto;position:relative}
+ .serpente figure img{height:auto;aspect-ratio:auto;max-height:max(72vw,58svh)}
+}
+@media(max-width:390px){
+ #livro:has(.serpente) #nome{white-space:normal;font-size:clamp(14px,3.9vw,15px);text-wrap:balance}
+ .serpente h2{font-size:clamp(36px,11vw,44px)}
+}
+
+.patinho figure{background:#0c2735}
+.patinho figure img{object-position:52% 44%}
+.patinho article p{hyphens:auto}
+@media(max-width:850px),(max-aspect-ratio:4/5){
+ .patinho figure{height:auto;position:relative}
+ .patinho figure img{height:auto;aspect-ratio:1064/1478;object-fit:contain;max-height:78svh;display:block}
+ .patinho article{padding-block:2rem 4rem}
+}

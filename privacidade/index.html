@@ -1,85 +1,68 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Privacidade — Entre Sábios</title>
-  <meta name="description" content="Saiba quais dados o Entre Sábios usa para preferências locais, medição de visitas, contador online e publicidade." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://entresabios.com/privacidade/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://entresabios.com/privacidade/" />
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:site_name" content="Entre Sábios" />
-  <meta property="og:title" content="Privacidade — Entre Sábios" />
-  <meta property="og:description" content="Como o Entre Sábios usa dados e serviços de terceiros." />
-  <meta property="og:image" content="https://entresabios.com/assets/entre-sabios-social.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script>
-    (function applySavedTheme() {
-      try {
-        var theme = localStorage.getItem('entreSabiosTheme');
-        if (theme === 'night') document.documentElement.dataset.theme = 'night';
-      } catch (error) {
-        document.documentElement.dataset.theme = 'day';
-      }
-    })();
-  </script>
-  <link rel="stylesheet" href="../css/base.css?v=20260809-seo-library-1" />
-  <link rel="stylesheet" href="../css/layout.css?v=20260809-seo-library-1" />
-  <link rel="stylesheet" href="../css/components.css?v=20260809-seo-library-1" />
-  <link rel="stylesheet" href="../css/modals.css?v=20260809-seo-library-1" />
-  <link rel="stylesheet" href="../css/responsive.css?v=20260809-seo-library-1" />
-  <link rel="stylesheet" href="../seo.css?v=20261006-header-contrast-2" />
-  <link rel="icon" href="/assets/brand-icon.jpg" type="image/jpeg" />
-  <link rel="apple-touch-icon" href="/assets/brand-icon.jpg" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Privacidade — Entre Sábios","url":"https://entresabios.com/privacidade/","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","@id":"https://entresabios.com/#website"},"dateModified":"2026-10-06"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://entresabios.com/"},{"@type":"ListItem","position":2,"name":"Privacidade","item":"https://entresabios.com/privacidade/"}]}</script>
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#103e38">
+<title>Privacidade — Entre Sábios</title>
+<meta name="description" content="Como funcionam as escolhas de sentimentos, a estante neste navegador, o compartilhamento e a hospedagem do Entre Sábios.">
+<link rel="canonical" href="https://entresabios.com/privacidade/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Privacidade — Entre Sábios">
+<meta property="og:description" content="Como funcionam as escolhas de sentimentos, a estante neste navegador, o compartilhamento e a hospedagem do Entre Sábios.">
+<meta property="og:url" content="https://entresabios.com/privacidade/">
+<meta property="og:image" content="https://entresabios.com/encontro/arte/capa.webp">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Entre Sábios">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Privacidade — Entre Sábios","url":"https://entresabios.com/privacidade/","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","@id":"https://entresabios.com/#website","name":"Entre Sábios","url":"https://entresabios.com/"},"dateModified":"2026-12-17","description":"Como funcionam as escolhas de sentimentos, a estante neste navegador, o compartilhamento e a hospedagem do Entre Sábios."}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://entresabios.com/"},{"@type":"ListItem","position":2,"name":"Privacidade","item":"https://entresabios.com/privacidade/"}]}</script>
+<link rel="icon" href="../edicao/arte/marca.svg">
+<link rel="stylesheet" href="../leituras/leitura.css">
+<link rel="stylesheet" href="../edicao/acervo.css">
+<link rel="stylesheet" href="../edicao/estante.css">
 </head>
-<body class="seo-page">
-  <header class="topbar seo-topbar">
-    <a class="brand" href="../" aria-label="Entre Sábios, página inicial">
-      <div class="brand-icon" aria-hidden="true"></div>
-      <div class="brand-text">
-        <div class="brand-title">ENTRE SÁBIOS</div>
-        <div class="brand-subtitle">Reflexões para a vida</div>
-      </div>
-    </a>
-    <a class="seo-home-link" href="../">Voltar ao início</a>
-  </header>
-  <main class="seo-container">
+<body id="topo" class="es-acervo">
+<a class="pular" href="#texto">Pular para a leitura</a>
+<header><nav aria-label="Navegação principal">
+<a class="marca" href="../"><img width="24" height="24" alt="" src="../edicao/arte/marca.svg">Entre Sábios</a>
+<a href="../leituras/">Leituras</a>
+<a href="../encontro/">Sentimentos</a>
+<a href="#salvas" data-es-estante hidden>Leituras salvas</a>
+</nav></header>
+<main class="seo-container" id="texto">
     <article class="seo-card seo-article">
       <nav class="seo-breadcrumb" aria-label="Navegação estrutural"><a href="../">Início</a> <span aria-hidden="true">/</span> <span aria-current="page">Privacidade</span></nav>
       <h1>Privacidade</h1>
-      <p class="seo-lead">Esta página explica o que acontece com os dados ao usar o Entre Sábios e como entrar em contato conosco.</p>
-
-      <section>
-        <h2>Suas escolhas no navegador</h2>
-        <p>O site guarda no seu navegador preferências como tema visual, leituras salvas, reações e histórico de leitura. Esses dados permitem retomar a experiência no mesmo navegador. Você pode apagá-los nas configurações do navegador; o Entre Sábios não oferece conta para sincronizá-los entre dispositivos.</p>
-      </section>
-
-      <section>
-        <h2>Medição e contador online</h2>
-        <p>Usamos o Google Analytics para medir visitas e entender o uso do site. O contador de pessoas online usa o Firebase Realtime Database: durante a sessão, cria um identificador aleatório e registra horários de presença. O site tenta remover esse registro quando a conexão termina ou a página é fechada. Esses serviços podem tratar dados técnicos conforme as <a href="https://policies.google.com/privacy?hl=pt-BR">políticas de privacidade do Google</a>.</p>
-      </section>
-
-      <section>
-        <h2>Publicidade e cookies</h2>
-        <p>O site carrega o código do Google AdSense. Quando a publicidade estiver habilitada, o Google e seus parceiros poderão usar cookies ou identificadores para veicular e medir anúncios, inclusive anúncios personalizados quando permitidos. Você pode conhecer e ajustar as opções de anúncios em <a href="https://myadcenter.google.com/">Minha Central de Anúncios</a> e controlar ou excluir cookies nas configurações do navegador. Bloquear esses recursos pode afetar algumas funções.</p>
-      </section>
-
-      <section>
-        <h2>Contato</h2>
-        <p>Se você nos escrever por e-mail, receberemos as informações que enviar para responder à sua mensagem. Para dúvidas sobre esta página ou sobre o uso de dados pelo Entre Sábios, escreva para <a href="mailto:ph.pedrocontato@gmail.com">ph.pedrocontato@gmail.com</a>.</p>
-      </section>
-
-      <p>Última atualização: <time datetime="2026-10-06">06/10/2026</time>.</p>
-      <section class="seo-cta">
-        <h2>Sobre o projeto</h2>
-        <p>Conheça também os critérios de autoria, fontes e revisão dos textos.</p>
-        <a class="seo-button" href="../sobre/">Processo editorial</a>
-      </section>
-    </article>
+<p class="seo-lead">Você pode ler sem criar uma conta. Ao escolher um sentimento, é o próprio navegador que procura uma passagem.</p>
+<section>
+<h2>O que fica nesta visita</h2>
+<p>A combinação dos sentimentos e a ordem das leituras ficam na memória da página de Sentimentos. Em “Como escolhemos as leituras?”, use “Esquecer escolhas” para recomeçar. Recarregar essa página também encerra a sequência.</p>
+<p>O som das histórias é produzido no aparelho. O site não pede acesso ao microfone.</p>
+</section>
+<section>
+<h2>O que fica guardado</h2>
+<p>Quando você toca na estrela, o título, o crédito, a identificação da obra e a data ficam guardados neste navegador. Um conto do primeiro acervo também guarda um resumo. O navegador registra quais desses contos já foram abertos para exibir a indicação “Lido”. Os seus sentimentos não fazem parte desses registros.</p>
+<p>As reflexões que você salvou na edição anterior conservam o texto e a atribuição de então. Preferências e históricos daquela edição podem continuar no aparelho. A estante não sincroniza dados entre dispositivos. Quem usa o mesmo perfil do navegador pode ver o que você salvou.</p>
+<p>Para retirar um item, abra “Leituras salvas” e escolha “Remover”. Para apagar também as preferências e os históricos antigos, exclua os dados deste site nas configurações do navegador. Essa limpeza apaga a estante. Em navegação privada ou com o armazenamento bloqueado, as leituras podem não ficar disponíveis na próxima visita.</p>
+</section>
+<section>
+<h2>Quando você compartilha</h2>
+<p>O cartão é feito no aparelho. Ele mostra o título, o crédito, uma gravura e o endereço da obra. O aplicativo que você escolher para o envio recebe o que for compartilhado. O cartão deixa de fora as escolhas de sentimentos e o conteúdo da estante.</p>
+</section>
+<section>
+<h2>Hospedagem e outros sites</h2>
+<p>Esta edição dispensa anúncios, contadores de presença e serviços de análise de audiência. O Entre Sábios não instala cookies de publicidade. O navegador solicita ao servidor os endereços das páginas e dos arquivos que você abre. O histórico do navegador também pode registrar essas visitas.</p>
+<p>A hospedagem no GitHub Pages <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener noreferrer" target="_blank">registra o endereço IP da visita para fins de segurança</a>. As fontes tipográficas e as ilustrações são servidas pelo próprio site. Ao seguir uma referência externa, passam a valer as práticas do site de destino.</p>
+</section>
+<section>
+<h2>Contato</h2>
+<p>Se você escrever para <a href="mailto:ph.pedrocontato@gmail.com">ph.pedrocontato@gmail.com</a>, usaremos o endereço e as informações que enviar para tratar do seu pedido. Esse também é o canal para dúvidas sobre privacidade e solicitações relativas aos seus dados.</p>
+<p>Atualizada em <time datetime="2026-12-17">17 de dezembro de 2026</time>.</p>
+</section>
+<section class="seo-cta"><h2>Sobre o projeto</h2><a class="seo-button" href="../sobre/">Conheça o processo editorial</a></section>
+</article>
   </main>
-</body>
-</html>
+<footer class="es-rodape"><a href="../">À margem do sonho</a><a href="../leituras/">Leituras</a><a href="../contos/">Contos</a><a href="../ensaios/">Ensaios</a><a href="../pensadores/">Pensadores</a><a href="../sobre/">Sobre</a><a href="../privacidade/">Privacidade</a><a href="#topo">Voltar ao alto ↑</a></footer>
+<script src="../edicao/estante.js"></script>
+</body></html>
