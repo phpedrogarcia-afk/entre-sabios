@@ -63,7 +63,7 @@ article details{font-size:16px;padding:6px 0;border:0}
 @media(max-width:760px){
 aside{width:100%;height:clamp(146px,42vw,235px);position:relative;background-position:50% 56%;padding:18px 6vw}
 #marca{font-size:26px}#convite{display:none}.mobile{display:flex;margin:24px 0 0}.mobile img{width:29%}
-main{margin:0;padding:26px 5vw 40px}h1{font-size:clamp(38px,9.1vw,54px);margin:9px 0 12px}h1 br{display:none}h1 br+em:before{content:' '}
+main{margin:0;padding:26px 5vw 40px}h1,#sala>h2{font-size:clamp(38px,9.1vw,54px);margin:9px 0 12px}h1 br{display:none}h1 br+em:before{content:' '}
 .sub{font-size:16px}#lista{gap:7px;margin-top:18px}
 #lista button{font-size:16px;min-height:48px;gap:6px;position:relative;line-height:1.23}
 svg{width:20px;height:20px}#lista button b{position:absolute;right:3px;top:0;font-size:10px}
