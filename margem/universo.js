@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s)
 const pontos=[
  ['sonho','O sonho da','borboleta','Zhuangzi','Quem acordou à sombra da árvore?','Ler a passagem','encontro/arte/capa.webp','','O sonho','52%','52%','aquilo','O que há antes de acordar?'],
  ['canto','Oito','sílabas','Agostinho · Tempo e luto','Quando a segunda sílaba começa, a primeira já não está aqui.','Ler e ouvir','margem/arte/ouvido.webp','','Oito sílabas','55%','55%'],
- ['caverna','De volta à','caverna','Platão','Os que ficaram sabem de uma coisa. Antes de subir, ele enxergava melhor.','Ler a alegoria','margem/arte/caverna.webp','','A caverna','52%','36%'],
+ ['caverna','A caverna','de Platão','A República · VII','Uma sombra passa. Alguém fala. De quem é a voz?','Ler a alegoria','margem/arte/caverna/faixa0.webp','','A caverna','50%','50%'],
  ['aquilo','Eu Sou','Aquilo','Nisargadatta Maharaj','Se fosse preciso abrir mão do prazer para se livrar da dor, alguém preferiria ficar com os dois.','Entrar nos diálogos','encontro/arte/sala.webp','encontro/index.html#sala','Eu Sou Aquilo','63%','60%'],
  ['bonde','O passageiro','','Franz Kafka','Um homem não sabe o que justifica seu lugar no mundo. O bonde se aproxima de uma parada.','Ler Kafka','margem/arte/bonde.webp','','O passageiro','81%','86%',],
  ['louvor','A senhora','de pouca fé','Fiódor Dostoiévski','Ela passaria a noite à cabeceira de um doente. E se, de manhã, ele se queixasse dela?','Ler o diálogo','margem/arte/louvor.webp','','A senhora','66%','62%',],
@@ -253,7 +253,7 @@ mapa.addEventListener('click',e=>{
 function paginar(id,src){
  const descricoes={
   sonho:'Um homem à beira da água, sob a árvore.',
-  caverna:'À esquerda, os prisioneiros diante das sombras. À direita, a escada dá para um vale ao sol.',
+  caverna:'Homens acorrentados olham as sombras de um vaso e de um cavalo na pedra.',
   ensaio:'Quarto escuro. Uma janela entre cortinas vermelhas se abre para a noite.',
   louvor:'Uma senhora de chapéu sob a luz do outono.',
   bonde:'Uma passageira junto à saída do bonde.'
@@ -261,19 +261,7 @@ function paginar(id,src){
  folha.innerHTML='<div class="livro pagina '+id+'"><figure><img src="'+src+'" alt=""></figure><article>'+leituras[id]+'</article></div>'
  const img=folha.querySelector('img')
  img.alt=descricoes[id]
- if(id==='caverna'){
-  const volta=folha.querySelector('#regresso')
-  const virar=()=>{
-   if(!mover){img.removeAttribute('style');return}
-   const fim=volta.getBoundingClientRect().top-folha.getBoundingClientRect().top+folha.scrollTop
-   const p=Math.min(1,Math.max(0,folha.scrollTop/Math.max(1,fim-.38*folha.clientHeight)))
-   const sol=Math.sin(Math.PI*p)**2
-   img.style.setProperty('--olhar',(22+70*sol)+'%')
-   img.style.setProperty('--claridade',.94+.26*sol)
-  }
-  folha.onscroll=virar
-  virar()
- }
+ if(id==='caverna') liberarCaverna=acompanharCaverna(img.parentElement,folha.querySelector('article'),img,mover)
 }
 function integrar(doc){
  doc.addEventListener('click',e=>{
@@ -288,8 +276,9 @@ function integrar(doc){
  })
 }
 
-let som,ligado=false
+let som,ligado=false,liberarCaverna=null
 function silenciar(){
+ liberarCaverna?.();liberarCaverna=null
  if(typeof pararVerso==='function')pararVerso()
  ligado=false
  folha.onscroll=null
@@ -370,3 +359,168 @@ function atualizarGravuras(){
 window.addEventListener('resize',atualizarGravuras)
 document.fonts.ready.then(fundo)
 fundo()
+
+// Livro VII. O parágrafo que chegou à linha de leitura escolhe a pintura.
+// Nenhum observador muda a posição de quem lê.
+function acompanharCaverna(fig, artigo, inicial, movimentoDaCapa) {
+ const quadros = [
+  ['vertical0','Homens acorrentados olham as sombras de um vaso e de um cavalo na pedra.',.91,50,39],
+  ['vertical1','Atrás do muro, à luz da fogueira, dois homens erguem um cavalo e um vaso.',1.03,50,42],
+  ['rocha2','Já de pé, o homem de túnica vermelha protege os olhos com a mão.',1.13,40,30],
+  ['rocha3','Alguém puxa o homem pelo braço numa encosta pedregosa.',.95,52,20],
+  ['agua0','A sombra de um rosto e de um ramo sobre uma pedra clara.',1.07,52,54],
+  ['agua1','O homem se inclina. Na água aparece seu rosto, de cabeça para baixo.',1,48,46],
+  ['agua2','Uma lua fina e as estrelas acima dos ciprestes. Ele olha para cima.',.93,54,4],
+  ['agua3','Na mesma paisagem, o disco do sol sobre as montanhas.',1.08,53,4],
+  ['vertical2','De volta ao escuro, o homem aperta os olhos. Seus vizinhos riem.',.84,52,41]
+ ]
+ const largas = {0:'faixa0',1:'faixa1',8:'faixa2'}
+ const marcas = [...artigo.querySelectorAll('[data-cena]')]
+ const reduzir = matchMedia('(prefers-reduced-motion: reduce)')
+ const barra = livro.querySelector('.cab')
+ const menu = document.createElement('details')
+ menu.className = 'cv-escolhas'
+ menu.innerHTML = '<summary aria-label="Luz, movimento e som"><span>Luz e </span>som</summary><div><label><input type="checkbox" checked> Iluminação</label><label><input type="checkbox"> Movimento</label><label><input type="checkbox"> Som ambiente</label><small role="status"></small></div>'
+ barra.insertBefore(menu,document.getElementById('tam'))
+ const [luz, animar, ouvir] = menu.querySelectorAll('input')
+ const estado = menu.querySelector('small')
+ const botao = menu.querySelector('summary')
+ const vida = new AbortController(), opt = {signal:vida.signal}
+ const fora = e => {if (!menu.contains(e.target)) menu.open = false}
+ livro.addEventListener('pointerdown',fora,opt)
+ livro.addEventListener('focusin',fora,opt)
+ livro.addEventListener('keydown',e=>{
+  if (e.key==='Escape' && menu.open) {
+   e.preventDefault(); e.stopPropagation(); menu.open=false; botao.focus({preventScroll:true})
+  }
+ },{...opt,capture:true})
+ animar.checked = movimentoDaCapa && !reduzir.matches
+ function preferencia(){
+  if(reduzir.matches) animar.checked=false
+  animar.disabled=reduzir.matches
+  estado.textContent=reduzir.matches?'Movimento reduzido no dispositivo.':''
+  atualizar()
+ }
+ const camada = document.createElement('div')
+ camada.className='cv-luz'; camada.setAttribute('aria-hidden','true')
+ fig.append(camada)
+ const cache=new Map()
+ let atual=inicial, etapa=-1, alvo='', pedido=0, raf=0, audio=null, passo=0, amplo=false
+ const raiz='margem/arte/caverna/'
+ function fonte(i){return raiz+((amplo&&largas[i])||quadros[i][0])+'.webp'}
+ function carregar(url){
+  if(!cache.has(url)){
+   const im=new Image()
+   im.decoding='async'
+   const pronto=new Promise(resolve=>{
+    im.onload=()=>resolve(im)
+    im.onerror=()=>resolve(null)
+   })
+   im.src=url
+   cache.set(url,pronto)
+  }
+  return cache.get(url)
+ }
+ function luzDoQuadro(){
+  const [,,brilho,x,y]=quadros[etapa]
+  fig.style.setProperty('--cv-brilho',luz.checked ? brilho + (etapa===8 ? .16 : .035)*passo : 1)
+  fig.style.setProperty('--cv-x',x+'%')
+  fig.style.setProperty('--cv-y',y+'%')
+  fig.style.setProperty('--cv-corte',amplo&&largas[etapa]?'50%':x+'% '+y+'%')
+  fig.style.setProperty('--cv-zoom',animar.checked?1+.037*passo:1)
+  fig.style.setProperty('--cv-altura',animar.checked&&etapa===3?(passo*1.45)+'%':'0%')
+  fig.classList.toggle('com-luz',luz.checked)
+  fig.classList.toggle('com-gesto',animar.checked)
+ }
+ async function trocar(i,url,ida){
+  alvo=url
+  const vez=++pedido
+  if(!ida || !animar.checked) atual.hidden=true
+  const nova=await carregar(url)
+  if(vez!==pedido||vida.signal.aborted)return
+  if(!nova){
+   atual.hidden=true; fig.setAttribute('role','img');fig.setAttribute('aria-label',quadros[i][1])
+   fig.dataset.descricao=quadros[i][1]
+   return
+  }
+  fig.removeAttribute('role');fig.removeAttribute('aria-label');delete fig.dataset.descricao
+  nova.alt=quadros[i][1];nova.hidden=false
+  nova.getAnimations().forEach(a=>a.cancel())
+  if(nova!==atual) atual.replaceWith(nova)
+  atual=nova
+  if(ida&&animar.checked&&nova.animate)nova.animate([{opacity:.54},{opacity:1}],{duration:370,easing:'ease-out'})
+  if(i+1<quadros.length&&!navigator.connection?.saveData)carregar(fonte(i+1))
+ }
+ function atualizar(){
+  raf=0
+  if(!fig.isConnected||!folha.clientHeight)return
+  const topo=folha.getBoundingClientRect().top
+  const h=folha.clientHeight
+  const r=fig.getBoundingClientRect()
+  amplo=r.width/r.height>1.29
+  const limite=topo+(r.width>folha.clientWidth*.8?r.height+(h-r.height)*.34:h*.38)
+  const pos=marcas.map(m=>m.getBoundingClientRect().top)
+  let i=0
+  while(i+1<pos.length&&pos[i+1]<=limite)i++
+  const fim=pos[i+1]??(pos[i]+h*.95)
+  passo=Math.min(1,Math.max(0,(limite-pos[i])/Math.max(1,fim-pos[i])))
+  const ida=i===etapa+1&&etapa!==-1
+  const mudou=i!==etapa
+  etapa=i
+  if(mudou){fig.dataset.quadro=String(i);audio?.mudar(i)}
+  luzDoQuadro()
+  const url=fonte(i)
+  if(url!==alvo)trocar(i,url,ida)
+ }
+ function rolar(){if(!raf) raf=requestAnimationFrame(atualizar)}
+ const medir=new ResizeObserver(rolar)
+ for(const el of [artigo,folha,fig])medir.observe(el)
+ folha.onscroll=rolar
+ for(const el of [luz,animar])el.addEventListener('change',atualizar,opt)
+ reduzir.addEventListener('change',preferencia,opt)
+ ouvir.addEventListener('change',async()=>{
+  if(!ouvir.checked){audio?.parar();audio=null;return}
+  try{
+   const a=audio=arDaCaverna()
+   await a.abrir()
+   if(a===audio)a.mudar(etapa)
+  }catch{
+   audio?.parar();audio=null;ouvir.checked=false
+   estado.textContent='Não foi possível iniciar o som neste navegador.'
+  }
+ },opt)
+ document.addEventListener('visibilitychange',()=>audio?.pausa(document.hidden),opt)
+ window.addEventListener('pagehide',()=>{audio?.parar();audio=null;ouvir.checked=false},opt)
+ preferencia()
+ return ()=>{
+  vida.abort();medir.disconnect();cancelAnimationFrame(raf)
+  folha.onscroll=null;menu.remove();audio?.parar();audio=null;cache.clear()
+ }
+}
+
+// Ambiente original sem gravações. Ar da gruta, crepitar e água variam com a leitura.
+function arDaCaverna(){
+ const ac=new (window.AudioContext||window.webkitAudioContext)()
+ const saida=ac.createGain();saida.gain.value=0;saida.connect(ac.destination)
+ function faixa(hz, largura, tipo){
+  const fonte=ac.createBufferSource(), f=ac.createBiquadFilter(), v=ac.createGain()
+  const b=ac.createBuffer(1,ac.sampleRate*7,ac.sampleRate), a=b.getChannelData(0)
+  let pulso=0
+  for(let i=0;i<a.length;i++){
+   if(tipo==='fogo')pulso=Math.random()<.00008?Math.random():pulso*.996
+   else pulso=.7+.15*Math.sin(i*2*Math.PI/a.length*3)+.12*Math.sin(i*2*Math.PI/a.length*5)
+   a[i]=(Math.random()*2-1)*pulso
+  }
+  fonte.buffer=b;fonte.loop=true;f.type='bandpass';f.frequency.value=hz;f.Q.value=largura
+  v.gain.value=0;fonte.connect(f);f.connect(v);v.connect(saida);fonte.start()
+  return v.gain
+ }
+ const canais=[faixa(195,.78),faixa(1850,1,'fogo'),faixa(900,.62),faixa(3400,1.25)]
+ const mix=[[.14,0,0,0],[.10,.23,0,0],[.08,.37,0,0],[.19,0,.014,0],[.09,0,.025,.013],[.06,0,.042,.025],[.06,0,.007,.003],[.09,0,.024,.008],[.14,0,0,0]]
+ return {
+  async abrir(){await ac.resume();saida.gain.setTargetAtTime(.78,ac.currentTime,.35)},
+  mudar(i){canais.forEach((g,k)=>g.setTargetAtTime(mix[i][k],ac.currentTime,.36))},
+  pausa(v){(v?ac.suspend():ac.resume()).catch(()=>{})},
+  parar(){if(ac.state==='closed')return;saida.gain.setTargetAtTime(0,ac.currentTime,.012);setTimeout(()=>ac.close().catch(()=>{}),70)}
+ }
+}

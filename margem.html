@@ -55,18 +55,46 @@
 .pagina.ensaio :focus-visible{outline-color:#ffdb75}
 #mapa>a{margin-top:22px;color:var(--ouro)}
 #mapa h3{font-size:23px}
+</style><style>/* A mesma mancha de texto e a mesma barra do livro. */
+#livro .cab:has(.cv-escolhas) {position:relative;z-index:6}
+#livro .cv-escolhas {margin:0;border:0;padding:0;font:16px/1.35 D,sans-serif;color:#ffedc7}
+#livro .cv-escolhas summary {font:inherit;color:inherit;display:flex;align-items:center;min-height:44px;gap:.26em;cursor:pointer;list-style:none;padding:0 .3em}
+.cv-escolhas summary::-webkit-details-marker{display:none}
+#livro .cv-escolhas summary::after{content:"";width:.38em;height:.38em;border-bottom:1px solid;border-right:1px solid;transform:translateY(-2px) rotate(45deg);margin:0 .19em}
+#livro .cv-escolhas[open] summary::after {transform:rotate(225deg)}
+#livro .cv-escolhas div{position:absolute;right:4vw;top:98%;padding:.55em 1.15em;background:#122d2c;border:1px solid #ffedc75c;border-radius:7px;box-shadow:0 8px 24px #150d0926;max-height:68dvh;max-width:min(88vw,16rem);overflow:auto}
+.cv-escolhas label{display:flex;gap:.65em;align-items:center;min-height:45px;cursor:pointer}
+.cv-escolhas input{width:18px;height:18px;accent-color:#fac179}
+.cv-escolhas small:not(:empty){display:block;padding:.2em 0 .55em}
+#livro .pagina.caverna figure{position:sticky;top:0;isolation:isolate;align-self:start;margin:0;display:block;height:calc(100dvh - 51px);overflow:hidden;background:#201911}
+#livro .pagina.caverna figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--cv-corte,center);transform-origin:var(--cv-x) var(--cv-y);transform:translateY(var(--cv-altura)) scale(var(--cv-zoom));aspect-ratio:auto;filter:brightness(var(--cv-brilho,1))}
+#livro .pagina.caverna figure img[hidden]{display:none}
+#livro .pagina.caverna figure[data-descricao]::before{display:grid;place-items:center;height:100%;content:attr(data-descricao);color:#f8e9cb;padding:0 6%;font:italic 18px/1.45 F,serif}
+.cv-luz{pointer-events:none;position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse at var(--cv-x) var(--cv-y),#ffe4b438,transparent 58%,#1a0c0336);mix-blend-mode:soft-light}
+.com-luz .cv-luz{opacity:1}
+.com-luz:is([data-quadro="1"],[data-quadro="2"]) .cv-luz{background:radial-gradient(ellipse at 9% 33%,#ffc171aa,transparent 59%)}
+.com-luz[data-quadro="7"] .cv-luz{background:radial-gradient(circle at 69% 14%,#fffad987,transparent 50%)}
+.com-gesto img{transition:filter .5s}
 @media(max-width:740px),(max-aspect-ratio:4/5){
-.pagina.caverna figure{position:sticky;z-index:1;top:0;height:24svh;min-height:112px}
-.pagina.caverna img{aspect-ratio:auto}
-.pagina.caverna summary{scroll-margin-top:max(26svh,126px)}
+ #livro .pagina.caverna figure{height:clamp(104px,27svh,54vw);z-index:1}
+ #livro .pagina.caverna :is(summary,a,button){scroll-margin-top:max(30svh,124px)}
+ #livro .caverna article{padding-top:1.65em}
 }
-@media(max-height:520px){
-.pagina.caverna figure{position:static;height:auto;min-height:0;align-self:start}
-.pagina.caverna figure img{width:100%;height:auto;display:block;aspect-ratio:auto}
+@media(max-height:520px) and (orientation:landscape){
+ #livro .pagina.caverna{display:grid;grid-template-columns:39% 61%}
+ #livro .pagina.caverna figure{height:calc(100dvh - 51px)}
+ #livro .pagina.caverna article{padding:26px 4vw}
+ #livro .pagina.caverna :is(summary,a,button){scroll-margin-top:14px}
 }
-
-#palco:not(.viva)~#livro .pagina.caverna figure{position:static;height:auto;min-height:0;align-self:start}
-#palco:not(.viva)~#livro .pagina.caverna figure img{width:100%;height:auto;display:block;aspect-ratio:auto}
+@media(max-width:570px){
+ #livro .cab:has(.cv-escolhas) #nome{font-size:0}
+ #livro .cv-escolhas summary{font-size:14px}
+ #livro .cab:has(.cv-escolhas) button{padding-inline:5px}
+}
+@media(max-width:350px){#livro .cab:has(.cv-escolhas) img{display:none}}
+@media(prefers-reduced-motion:reduce){
+ #livro .pagina.caverna figure img{transform:none;transition:none}
+}
 
 </style><link rel="stylesheet" href="margem/canto.css"><style>#retomar:not([hidden]){display:block;background:#122327;color:#fff1cf;padding:16px 5vw}#retomar[hidden]{display:none}</style><link rel="stylesheet" href="edicao/estante.css"></head><body>
 <main id="palco" tabindex="-1">
@@ -91,7 +119,7 @@
 <div class="faixa"><button class="seta" id="antes" aria-label="Paisagem anterior"><svg viewBox="0 0 24 24"><path d="M15 4L7 12L15 20"/></svg></button><div id="tiras" aria-label="Escolha uma paisagem" role="group"></div><button class="seta" id="depois" aria-label="Próxima paisagem"><svg viewBox="0 0 24 24"><path d="M9 4L17 12L9 20"/></svg></button></div>
 </footer>
 <canvas aria-hidden="true"></canvas>
-<noscript><a href="leituras/">Leituras por sentimento</a>. Ative o JavaScript para explorar ou <a href="cavalo/index.html">leia o conto de carnaval</a>. <a id="feelingsGrid" href="encontro/">Sentimentos</a> · <a id="talesTitle" href="contos/">Contos</a> · <a href="ensaios/">Ensaios</a> · <a href="sobre/">Sobre</a> · <a href="privacidade/">Privacidade</a>.</noscript>
+<noscript><a href="contos/mito-da-caverna/">A caverna de Platão</a> · <a href="contos/serpente-e-o-campones/">A serpente e o camponês</a> · <a href="leituras/">Leituras por sentimento</a>. Ative o JavaScript para explorar ou <a href="cavalo/index.html">leia o conto de carnaval</a>. <a id="feelingsGrid" href="encontro/">Sentimentos</a> · <a id="talesTitle" href="contos/">Contos</a> · <a href="ensaios/">Ensaios</a> · <a href="sobre/">Sobre</a> · <a href="privacidade/">Privacidade</a>.</noscript>
 </main>
 <a hidden class="passo" id="retomar" href="#sentimentos">← Voltar à passagem</a>
 <section id="aurora" aria-label="Aurora de Friedrich Nietzsche" tabindex="-1">
@@ -305,7 +333,7 @@
 <a href="#olhos">Os olhos de Starbuck <small>Herman Melville · Moby-Dick · Raiva e perda</small></a>
 <a href="#pregao">Um doce ausente <small>Machado de Assis · Dom Casmurro</small></a>
 <a href="#oceano">O oceano de ouvido <small>Agostinho · Memória</small></a>
-<a href="#caverna">De volta à caverna <small>Platão · Reconto e diálogo</small></a>
+<a href="#caverna">A caverna de Platão <small>Livro VII · Reconto e diálogo</small></a>
 <a href="#aquilo">Eu Sou Aquilo <small>Nisargadatta · Dois diálogos condensados</small></a>
 <a href="#louvor">A senhora de pouca fé <small>Dostoiévski · Os irmãos Karamázov</small></a>
 <a href="#ensaio">Quem está olhando? <small>Krishnamurti · Palestra e ensaio</small></a>
@@ -330,7 +358,7 @@
 <details><summary>Créditos e fontes</summary>
 <p>À margem do sonho · Entre Sábios</p>
 <p>As notas de cada leitura indicam a obra de partida, o alcance dos recortes e a natureza das traduções. As traduções de trabalho foram preparadas para esta edição e não substituem edições críticas. Nos diálogos, as passagens em discurso indireto resumem o argumento.</p>
-<p>Astra é o nome dado à inteligência artificial utilizada nesta edição. As ficções, a composição musical, as notas assinadas por Astra e as traduções assim identificadas foram produzidas com IA. As ilustrações da edição também foram geradas com IA. A imagem da caverna vem do acervo de contos do Entre Sábios.</p>
+<p>Astra é o nome dado à inteligência artificial utilizada nesta edição. As ficções, a composição musical, as notas assinadas por Astra e as traduções assim identificadas foram produzidas com IA. As ilustrações da edição também foram geradas com IA. Na Caverna, o som de ar, fogo e água é criado no navegador quando você o escolhe.</p>
 <p>O som é produzido no navegador. As escolhas de sentimentos duram nesta página. Os links para textos de referência abrem em outra aba.</p>
 <p><a href="sobre/#fontes">Créditos e permissões de uso</a></p><p>Fontes · SIL OFL 1.1</p><div class="tipos">
 <a href="cavalo/tipos/fraunces-OFL.txt">Fraunces</a><a href="cavalo/tipos/lora-OFL.txt">Lora</a><a href="cavalo/tipos/dm-sans-OFL.txt">DM Sans</a><a href="cavalo/tipos/dm-mono-OFL.txt">DM Mono</a></div>
@@ -339,7 +367,7 @@
 <div class="cab"><button id="fechar"><img src="edicao/arte/marca.svg" alt="">Paisagens</button><span id="nome"></span><button hidden id="mutar" aria-label="Silenciar batidas" title="Silenciar batidas">♫</button><button id="tam" aria-label="Alternar tamanho do texto">Aa</button><button id="fim" aria-label="Fechar a obra">×</button></div>
 <div id="folha" tabindex="-1"></div>
 </dialog>
-<script src="margem/leituras.js"></script><template id="pag-olhos">
+<script src="margem/leituras.js?v=mo1"></script><template id="pag-olhos">
 <section class="livro leme">
 <figure><img src="margem/arte/olhos.webp" alt="Ahab e Starbuck se olham de perto. Entre os dois rostos, uma ave branca e o mar ao sol."></figure>
 <article>
@@ -677,7 +705,7 @@
 </article></section></template>
 <template id="pag-serpente">
 <section class="livro oitava serpente">
-<figure><img src="margem/arte/serpente.webp" width="1122" height="1402" alt="Junto às raízes de uma árvore, uma serpente verde e dourada ergue a cabeça. Um camponês se abaixa para ouvi-la. Atrás deles, a estrada faz curvas até as montanhas."></figure>
+<figure><img src="margem/arte/estrada.webp" width="1122" height="1402" alt="Um camponês se abaixa para ouvir a serpente junto às raízes. Entre os dois, a estrada se perde nas montanhas da Geórgia."></figure>
 <article><div class="voz">Geórgia · Conto popular</div>
 <h2>A parte <em>da serpente</em></h2><div class="voz">Reconto livre do Entre Sábios</div>
 <p>Na primeira vez, foi a serpente que chamou o homem.</p>
@@ -760,4 +788,4 @@
 <p><a href="https://www.augustinus.it/latino/confessioni/conf_10_libro.htm" target="_blank" rel="noopener">Confissões · latim, X, 8, 15 a 10, 17</a>. Abertura em paráfrase do acervo. Comentário editorial e tradução do fragmento pelo Entre Sábios com IA. Ilustração de <i>O maestro das marés</i>, gerada com IA.</p></details>
 <nav aria-label="Outras leituras"><a href="#canto">Agostinho · tempo e luto<br><em>Oito sílabas</em></a><a href="#sentimentos">Pelo que sinto<br><em>Sentimentos</em></a></nav>
 </article></section></template>
-<script src="margem/verso.js"></script><script src="edicao/estante.js"></script><script src="margem/universo.js"></script></body></html>
+<script src="margem/verso.js"></script><script src="edicao/estante.js"></script><script src="margem/universo.js?v=mo1"></script></body></html>
