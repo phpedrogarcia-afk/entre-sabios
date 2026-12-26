@@ -85,16 +85,25 @@ $('#acaso').onclick=()=>cena(vez+1+Math.floor(Math.random()*(pontos.length-1)))
 $('#mov').onclick=()=>luz(!mover,true)
 lua.addEventListener('change',()=>luz(!lua.matches))
 document.addEventListener('keydown',e=>{
+ if(e.defaultPrevented||e.isComposing||e.target.isContentEditable||e.target.closest('input,textarea,select'))return
+ if(e.repeat&&palco.contains(e.target)&&e.key==='Enter'&&e.target.closest('button,a')){
+  e.preventDefault();return
+ }
  if(document.querySelector('dialog.es-janela[open]')||scrollY>=palco.offsetHeight||mapa.open||livro.open||e.altKey||e.ctrlKey||e.metaKey)return
  if(['ArrowLeft','ArrowRight'].includes(e.key)){
-  e.preventDefault();cena(vez+(e.key==='ArrowLeft'?-1:1))
+  e.preventDefault();if(e.repeat)return;cena(vez+(e.key==='ArrowLeft'?-1:1))
   if(tiras.contains(document.activeElement))botoes[vez].focus({preventScroll:true})
  }
 })
-let tx,ty
-$('#ar').ontouchstart=e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY}
-$('#ar').ontouchend=e=>{
- const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty
+let inicioToque=null
+const arGesto=$('#ar')
+arGesto.ontouchstart=e=>{inicioToque=e.touches.length===1?e.touches[0]:null}
+arGesto.ontouchcancel=()=>{inicioToque=null}
+arGesto.ontouchend=e=>{
+ const inicio=inicioToque,fim=e.changedTouches[0]
+ inicioToque=null
+ if(!inicio||e.touches.length||!fim||fim.identifier!==inicio.identifier||livro.open||mapa.open)return
+ const dx=fim.clientX-inicio.clientX,dy=fim.clientY-inicio.clientY
  if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.5)cena(vez+(dx<0?1:-1))
 }
 function abrir(id){location.hash=id}
