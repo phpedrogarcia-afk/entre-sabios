@@ -1,0 +1,37 @@
+button.es-noite {
+  display:inline-flex;align-items:center;justify-content:center;gap:.48em;
+  font:inherit;font-size:1rem;line-height:1.4;color:inherit;border:none;background:none;
+  padding:.35em .12em;cursor:pointer;min-height:44px;outline-offset:3px
+}
+button.es-noite svg {width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round}
+button.es-noite:disabled {opacity:.7;cursor:default}
+button.es-noite[aria-pressed=true],#palco button.es-noite svg {color:#ffda87;filter:drop-shadow(0 1px 3px #051713)}
+button.es-noite:focus-visible,#mapa #acaso:focus-visible {outline:3px solid #8ee4dc;outline-offset:2px}
+#palco button.es-noite{min-width:5.8rem;text-shadow:0 1px 5px #000;justify-content:flex-start}
+#mapa .es-caminhos #acaso{display:inline-flex;gap:.3em;align-items:center;font:inherit;color:#ffdc8c;
+  min-height:44px;min-width:0;width:auto;height:auto;text-decoration:underline;text-underline-offset:.24em;
+  border:0;padding:0;background:transparent;border-radius:0;cursor:pointer}
+#mapa .es-caminhos #acaso svg{width:1rem;height:1rem;fill:currentColor}
+@media(max-width:60rem){
+  #palco button.es-noite span,.es-acervo header .es-noite span{display:none}
+  #palco button.es-noite,.es-acervo header .es-noite{min-width:40px;width:40px;padding:0;justify-content:center}
+  .es-acervo header nav:has(.es-noite){column-gap:clamp(.44rem,2vw,1rem)}
+  .es-acervo header nav .es-noite{margin-inline-start:auto}
+}
+@media(max-width:46rem){
+  #palco header{flex-wrap:wrap;row-gap:4px}
+  #palco header nav{margin-left:auto;gap:clamp(4px,1.7vw,10px)}
+  #palco #agua{font-size:min(1.1rem,5.2vw)}
+  #palco .barra{flex-wrap:wrap}
+  #palco .barra a{max-width:100%;overflow-wrap:anywhere}
+}
+@media(max-width:42rem){
+  .es-acervo header nav:has(.es-noite) .marca{flex-basis:calc(100% - 60px);padding-bottom:0}
+  .es-acervo header nav:has(.es-noite) :is(.marca,.es-noite){order:-1}
+  .es-acervo header nav:has(.es-noite) {column-gap:clamp(.68rem,4vw,1.2rem)}
+}
+@media(max-width:23rem){
+  #palco header nav{gap:1px}
+  #palco button.es-noite{min-width:34px;width:34px}
+  #palco header .marca{font-size:clamp(.96rem,5.1vw,1.26rem)}
+}

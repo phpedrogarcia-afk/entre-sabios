@@ -164,7 +164,48 @@
   miolo.append(local, aviso, lista)
   estante.append(miolo, detalhe)
   let origem, anterior, posicao, pedido
+let terminarGravura = null
+  let oficina = null
+  function tirarGravura() {
+    terminarGravura?.()
+    terminarGravura = null
+  }
+  function pedirArquivo(arquivo, folha) {
+    const url = new URL('edicao/'+arquivo, raiz).href
+    const el = document.createElement(folha ? 'link' : 'script')
+    if (folha) {
+      if (Array.from(document.styleSheets).some(f => f.href === url)) return Promise.resolve()
+      el.rel = 'stylesheet'
+      el.href = url
+    } else {
+      el.src = url
+    }
+    return new Promise((resolve, reject) => {
+      el.onload = resolve
+      el.onerror = () => { el.remove(); reject(new Error(arquivo)) }
+      document.head.append(el)
+    })
+  }
+  async function gravuraNaEstante(id, solicitacao) {
+    try {
+      if (!oficina) {
+        oficina = Promise.all([
+          pedirArquivo('gravuras.css', true),
+          pedirArquivo('noite.css', true),
+          window.GravurasEntreSabios || pedirArquivo('gravuras.js'),
+          window.NoiteEntreSabios || pedirArquivo('noite.js')
+        ])
+      }
+      await oficina
+      if (solicitacao !== pedido || !estante.open || detalhe.hidden) return
+      terminarGravura = window.GravurasEntreSabios(corpo, id.slice(5), estante)
+    } catch {
+      // O corpo completo permanece disponível se a ilustração não chegar.
+      oficina = null
+    }
+  }
   function voltarLista() {
+    tirarGravura()
     pedido?.abort()
     pedido = null
     detalhe.hidden = true
@@ -196,6 +237,7 @@
     if (!detalhe.hidden && e.cancelable) { e.preventDefault(); voltarLista() }
   })
   estante.addEventListener('close', () => {
+    tirarGravura()
     pedido?.abort()
     pedido = null
     lista.replaceChildren()
@@ -278,6 +320,7 @@
       }
       acoes(corpo, id, true)
       corpo.append(link(id, 'Ler na página do conto'))
+      if (blocos[0].hasAttribute('data-gravuras')) gravuraNaEstante(id, solicitacao)
     } catch {
       if (pedido !== solicitacao) return
       carregando.textContent = 'Não foi possível abrir o conto aqui.'

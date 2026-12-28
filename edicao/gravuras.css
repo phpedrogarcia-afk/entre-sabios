@@ -1,0 +1,140 @@
+/* Coluna de leitura e luz. As regras só entram em vigor com o roteiro validado. */
+main.es-ilustrada {
+  display:grid;grid-template-columns:46% minmax(0,1fr);align-items:start;
+  color:#352719;background:#f9eacc;--pinheiro:#372817;--nevoa:#654e35;--barro:#933d22
+}
+main.es-ilustrada article.seo-card {width:min(80%,38rem);margin:clamp(2.2rem,5vw,6rem) auto}
+main.es-ilustrada h1 {font-size:clamp(2.55rem,4.8vw,4.5rem);line-height:1.06;margin:.32em 0 .35em}
+main.es-ilustrada .seo-breadcrumb {font-size:.9rem;margin-bottom:1.3rem}
+main.es-ilustrada .seo-lead {font:clamp(1.18rem,1.59vw,1.35rem)/1.62 Fraunces,Georgia,serif;color:inherit;margin:1rem 0 1.35rem}
+main.es-ilustrada :is(.seo-byline,.seo-meta) {font-size:.95rem;line-height:1.6}
+main.es-ilustrada .seo-meta {gap:.1rem;padding-top:.75rem}
+main.es-ilustrada [data-es-conto] > p {font:clamp(1.28rem,1.65vw,1.47rem)/1.66 Fraunces,Georgia,serif}
+main.es-ilustrada [data-es-conto] > h2 {color:var(--barro)}
+main.es-ilustrada .es-colofao {margin:2rem 0;color:var(--nevoa)}
+main.es-ilustrada.es-maior [data-es-conto] > p {font-size:clamp(1.5rem,2.2vw,1.85rem)}
+dialog.es-janela .es-maior > p:not(.es-discreto) {font-size:1.35rem}
+main.es-ilustrada.es-sem-cena {display:block}
+main.es-ilustrada.es-sem-cena article {display:flow-root;margin-block:0;padding-block:2.6rem}
+main.es-ilustrada .seo-button {color:#ffefcc;background:#163f36}
+
+.es-prancha {
+  --es-barra:46px;--es-altura:100vh;--es-altura:100svh;
+  display:flex;flex-direction:column;position:sticky;top:var(--es-cab,0px);z-index:1;
+  margin:0;background:#071c1c;color:#fff3d8;min-width:0;isolation:isolate
+}
+.es-prancha .es-cena {
+  position:relative;display:grid;place-items:center;overflow:hidden;isolation:isolate;box-sizing:border-box;
+  margin:0;min-height:0;height:calc(var(--es-altura) - var(--es-barra));
+  color:#fff3d8;background:#20190f;text-align:center;font:1.1rem/1.55 ESLora,Georgia,serif;text-wrap:balance
+}
+.es-prancha .es-cena img {
+  display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;border-radius:0;
+  object-fit:cover;object-position:var(--es-foco);transform-origin:var(--es-foco);
+  transform:scale(var(--es-zoom,1));filter:brightness(var(--es-luz,1))
+}
+.es-prancha .es-inteira img {object-fit:contain;object-position:center;transform:none}
+.es-prancha .es-gestos {
+  display:flex;gap:clamp(.2rem,1vw,1rem);justify-content:center;align-items:center;flex-wrap:wrap;
+  padding:1px .38rem;box-sizing:border-box;min-height:var(--es-barra);
+  line-height:1.3;color:#fff3d8;background:#081b1c
+}
+.es-prancha [hidden],.es-sem-cena .es-descricao {display:none!important}
+.es-ilustrada .es-descricao {
+  position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);
+  padding:0;margin:-1px;white-space:nowrap;border:0
+}
+.es-prancha .es-gestos button,dialog.es-ampliada .es-sair {
+  display:inline-flex;align-items:center;justify-content:center;position:static;appearance:none;
+  min-height:44px;min-width:44px;max-width:100%;width:auto;height:auto;margin:0;padding:0 .4em;
+  border:0;border-radius:.24rem;letter-spacing:normal;text-transform:none;background:none;color:inherit;
+  box-shadow:none;cursor:pointer;touch-action:manipulation;font:1rem/1.25 ESDM,DM,sans-serif
+}
+.es-prancha .es-gestos button.es-noite {margin-right:auto}
+.es-prancha .es-gestos .es-letra {font:1.28rem/1 ESFraunces,Fraunces,Georgia,serif}
+.es-prancha .es-gestos button:is(:hover,[aria-pressed=true]) {color:#ffda87}
+.es-prancha .es-gestos button:is(:disabled,[aria-disabled=true]) {opacity:.5;cursor:default}
+.es-prancha .es-gestos button:focus-visible,dialog.es-ampliada .es-sair:focus-visible {outline:2px solid #ffda87;outline-offset:-2px}
+.es-prancha .es-gestos button svg {width:21px;height:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-width:1.6}
+.es-prancha .es-gestos button.es-gesto[aria-pressed=true] {color:inherit}
+.es-prancha .es-gestos button.es-gesto svg {width:19px;height:19px}
+
+dialog.es-ampliada[open] {
+  display:grid;place-items:center;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;
+  padding:0;margin:0;overflow:hidden;background:#0c100e;color:#fff3d8;border:none
+}
+dialog.es-ampliada::backdrop {background:#0c100e}
+dialog.es-ampliada img {display:block;width:100%;height:100%;max-width:100vw;max-height:100dvh;object-fit:contain}
+dialog.es-ampliada .es-sair {
+  position:absolute;top:max(.65rem,env(safe-area-inset-top));right:max(.65rem,env(safe-area-inset-right));
+  border-radius:50%;font:2rem/1 ESDM,sans-serif;padding:0 0 .12rem;background:#071c1ceb
+}
+html:has(.es-ampliada[open]) {overflow:hidden}
+.es-impressa {display:block;width:100%;height:auto;margin:1.4em 0}
+/* O botão já está sob o cabeçalho fixo. A margem reservada ao resto
+   da estante empurrava a leitura para o quadro anterior ao focá-lo. */
+dialog.es-janela .es-prancha .es-gestos button {scroll-margin:0}
+dialog.es-janela .es-prancha {
+  --es-altura:min(61vw,37vh,23rem);--es-altura:min(61vw,37svh,23rem);
+  margin:0 calc(-1 * clamp(1rem,4vw,2rem)) 1.4rem
+}
+dialog.es-janela .es-ilustrada :is(a,button):not(.es-gestos button) {scroll-margin-top:calc(var(--es-cab,5rem) + 37svh + 1rem)}
+@media(max-width:52rem) and (orientation:portrait), (max-width:27.99rem) {
+  main.es-ilustrada {display:block}
+  main.es-ilustrada .es-prancha {--es-altura:min(calc(55vw + var(--es-barra)),33vh);--es-altura:min(calc(55vw + var(--es-barra)),33svh)}
+  main.es-ilustrada article.seo-card {width:min(88%,38rem);margin-block:0;padding-block:2rem 3.8rem;display:flow-root}
+  main.es-ilustrada .seo-breadcrumb {margin-bottom:.85rem}
+  main.es-ilustrada .seo-meta {font-size:.9rem}
+  main.es-ilustrada :is(a,button):not(.es-gestos button) {scroll-margin-top:calc(33svh + 1rem)}
+}
+@media(max-width:60rem){
+  .es-prancha .es-gestos {gap:.12rem}
+  .es-prancha .es-gestos button {padding:0 .25rem}
+  .es-prancha .es-gestos button.es-noite span {display:inline}
+  main.es-ilustrada article.seo-card {width:88%}
+}
+@media(max-width:23rem),(min-width:40rem) and (max-width:47rem) and (orientation:landscape) {
+  .es-prancha .es-gestos button.es-noite span {display:none}
+}
+@media(max-width:24rem) {
+  .es-prancha .es-gestos {padding-inline:0}
+  .es-prancha .es-gestos button {font-size:.92rem}
+  main.es-ilustrada h1 {font-size:2.32rem}
+}
+@media screen {
+  .es-ilustrada:not(.es-sem-cena) .es-prancha {height:var(--es-altura)}
+  .es-prancha .es-cena {flex:1}
+  .es-prancha .es-gestos {flex:none}
+}
+@media(max-height:32rem){
+  dialog.es-janela:has(.es-ilustrada) .es-cabecalho {padding-block:.15rem}
+  dialog.es-janela .es-prancha {--es-altura:36svh}
+}
+@media(max-height:32rem) and (orientation:landscape) and (min-width:28rem) {
+  dialog.es-janela:has(.es-ilustrada) {width:min(94vw,58rem)}
+  dialog.es-janela .es-conto:has(.es-ilustrada) {padding-inline:.85rem}
+  dialog.es-janela .es-ilustrada:not(.es-sem-cena) {padding-inline-start:48%}
+  dialog.es-janela .es-ilustrada:not(.es-sem-cena) .es-prancha {
+    --es-altura:calc(89svh - var(--es-cab,3rem));
+    width:88%;margin:0 0 calc(-1 * var(--es-altura)) -92.3%
+  }
+  dialog.es-janela .es-ilustrada :is(a,button):not(.es-gestos button) {scroll-margin-top:4rem}
+  .es-prancha .es-gestos {padding-inline:.08rem;gap:0}
+  .es-prancha .es-gestos button {min-width:40px;padding:0 .11rem;font-size:.94rem}
+  .es-prancha .es-gestos button.es-noite span {display:none}
+  main.es-ilustrada h1 {font-size:clamp(1.95rem,5vw,2.7rem)}
+  main.es-ilustrada .seo-article {min-width:0}
+  main.es-ilustrada .seo-lead {font-size:1.12rem}
+}
+@media(max-width:34.5rem) and (orientation:landscape) {
+  .es-prancha .es-gestos button {min-width:34px;padding-inline:0}
+  .es-prancha .es-gestos .es-so {width:2.5rem;font-size:.9rem;line-height:1.15}
+  main.es-ilustrada [data-es-conto] > p {font-size:1.11rem}
+  main.es-ilustrada.es-maior [data-es-conto] > p {font-size:1.35rem}
+  main.es-ilustrada h1 {font-size:1.86rem}
+}
+@media print {
+  main.es-ilustrada {display:block;color:#111;background:white}
+  main.es-ilustrada article {width:100%;margin:0}
+  .es-prancha,dialog.es-ampliada[open],button.es-noite {display:none}
+}
