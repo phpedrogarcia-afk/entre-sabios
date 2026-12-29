@@ -138,3 +138,37 @@ dialog.es-janela .es-ilustrada :is(a,button):not(.es-gestos button) {scroll-marg
   main.es-ilustrada article {width:100%;margin:0}
   .es-prancha,dialog.es-ampliada[open],button.es-noite {display:none}
 }
+
+/* Antes da leitura interativa, reservar a mesma coluna e a mesma altura.
+   O texto e as gravuras de noscript continuam independentes desta antecipação. */
+.es-abertura{display:none}
+@media screen and (scripting:enabled) {
+  main[data-gravuras]:not(.es-ilustrada){
+    display:grid;grid-template-columns:46% minmax(0,1fr);align-items:start;
+    color:#352719;background:#f9eacc;--pinheiro:#372817;--nevoa:#654e35;--barro:#933d22
+  }
+  main[data-gravuras]:not(.es-ilustrada)>.es-abertura{
+    display:block;position:sticky;top:0;min-width:0;height:100vh;height:100svh;
+    padding-top:46px;background:linear-gradient(#081b1c 46px,#20190f 46px)
+  }
+  .es-abertura img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--foco,50% 50%)}
+  main[data-gravuras]:not(.es-ilustrada) article.seo-card{width:min(80%,38rem);margin:clamp(2.2rem,5vw,6rem) auto}
+  main[data-gravuras]:not(.es-ilustrada) h1{font-size:clamp(2.55rem,4.8vw,4.5rem);line-height:1.06;margin:.32em 0 .35em}
+  main[data-gravuras]:not(.es-ilustrada) .seo-breadcrumb{font-size:.9rem;margin-bottom:1.3rem}
+  main[data-gravuras]:not(.es-ilustrada) .seo-lead{font:clamp(1.18rem,1.59vw,1.35rem)/1.62 Fraunces,Georgia,serif;color:inherit;margin:1rem 0 1.35rem}
+  main[data-gravuras]:not(.es-ilustrada) :is(.seo-byline,.seo-meta){font-size:.95rem;line-height:1.6}
+  main[data-gravuras]:not(.es-ilustrada) .seo-meta {gap:.1rem;padding-top:.75rem}
+  @media(max-width:60rem){
+    main[data-gravuras]:not(.es-ilustrada) article.seo-card{width:88%}
+  }
+  @media(max-width:52rem) and (orientation:portrait), (max-width:27.99rem){
+    main[data-gravuras]:not(.es-ilustrada){display:block}
+    main[data-gravuras]:not(.es-ilustrada)>.es-abertura{height:min(calc(55vw + 46px),33vh);height:min(calc(55vw + 46px),33svh)}
+    main[data-gravuras]:not(.es-ilustrada) article.seo-card{width:min(88%,38rem);margin-block:0;padding-block:2rem 3.8rem;display:flow-root}
+    main[data-gravuras]:not(.es-ilustrada) .seo-meta{font-size:.9rem}
+    main[data-gravuras]:not(.es-ilustrada) .seo-breadcrumb{margin-bottom:.85rem}
+  }
+  @media(max-width:24rem){
+    main[data-gravuras]:not(.es-ilustrada) h1{font-size:2.32rem}
+  }
+}

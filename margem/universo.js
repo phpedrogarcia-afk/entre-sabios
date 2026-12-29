@@ -12,6 +12,18 @@ const pontos=[
  ['mares','O maestro','das marés','Um concerto para o Atlântico','Quando dissolveram a banda municipal, seu Aníbal ficou com a terça-feira livre.','Ir ao concerto','mares/arte/capa.webp','mares/index.html','O maestro','75%','91%'],
  ['circo','Circo do','Avesso','Três números e um segredo','Onde um peixe aprende a voar e a plateia descobre de quem eram os aplausos.','Entrar no circo','circo/arte/baia.webp','circo/index.html','O circo','60%','66%'],
 ]
+// Cada capa usa o mesmo endereço, título, autor e gravura do link de Caminhos.
+const capas=[...document.querySelectorAll('#mapa .es-portas a[data-conto]')].map(a=>{
+ const d=a.dataset
+ const o=['conto-'+d.conto,d.linha,d.italico,a.querySelector('small').textContent,
+  d.chamada,'Ler o conto',d.img,'',d.curto,d.x+'%',d.y+'%']
+ o.ficha=a
+ return o
+})
+// Conservar a chegada pela borboleta, pelas sílabas e pela Caverna.
+pontos.splice(3,0,...capas.slice(0,2))
+pontos.push(...capas.slice(2))
+
 const nome=o=>[o[1],o[2]].join(' ').trim()
 const livro=$('#livro'),folha=$('#folha'),palco=$('#palco'),tiras=$('#tiras'),img=$('#pintura')
 const lua=matchMedia('(prefers-reduced-motion: reduce)')
@@ -35,10 +47,19 @@ function luz(v,manual=false){
 }
 const botoes=pontos.map((o,i)=>{
  const b=document.createElement('button')
- b.innerHTML='<img loading="lazy" fetchpriority="low" src="miniaturas/'+o[0]+'.webp" alt=""><span>'+o[8]+'</span>'
+ const mini=document.createElement('img')
+ mini.loading='lazy';mini.fetchPriority='low';mini.alt=''
+ mini.src=o.ficha?o.ficha.querySelector('img').getAttribute('src'):'miniaturas/'+o[0]+'.webp'
+ const legenda=document.createElement('span')
+ legenda.textContent=o[8]
+ b.append(mini,legenda)
  const rotulo=nome(o).includes(o[8])?nome(o):o[8]+' · '+nome(o)
  b.setAttribute('aria-label',rotulo+' · '+o[3])
- b.onclick=()=>{if(i===vez)abrir(o[0]);else cena(i)}
+ b.onclick=()=>{
+  if(i!==vez)cena(i)
+  else if(o.ficha)location.assign(o.ficha.href)
+  else abrir(o[0])
+ }
  tiras.append(b);return b
 })
 const vertical=$('#capa-vertical'),ampla=$('#capa-inicial')
@@ -64,11 +85,13 @@ function cena(i,outra=false){
  const o=pontos[vez]
  palco.classList.toggle('outra',virada)
  palco.style.setProperty('--pos',virada?'35%':o[9]);palco.style.setProperty('--mobil',virada?'22%':o[10])
- pintura(virada?rev:o[6],virada?'Uma borboleta azul sobre a água. O homem é um ponto na outra margem.':vez===0?'Um homem de vermelho vê o sol sobre a lagoa.':'Ilustração de '+nome(o))
+ pintura(virada?rev:o[6],virada?'Uma borboleta azul sobre a água. O homem é um ponto na outra margem.':vez===0?'Um homem de vermelho vê o sol sobre a lagoa.':o.ficha?o.ficha.dataset.alt:'Ilustração de '+nome(o))
  $('#autor').textContent=o[3]
- $('#titulo').innerHTML=virada?'O sonho<br><em>de Zhou</em>':o[0]==='janela'?'Contra<em>campo</em>':o[0]==='carta'?'Correspon-<br><em>dências</em>':o[0]==='bonde'?'O <em>passageiro</em>':o[1]+'<br><em>'+o[2]+'</em>'
+ $('#titulo').innerHTML=virada?'O sonho<br><em>de Zhou</em>':o[0]==='janela'?'Contra<em>campo</em>':o[0]==='carta'?'Correspon-<br><em>dências</em>':o[0]==='bonde'?'O <em>passageiro</em>':o[1]+(o.ficha&&o[1].length===1?' ':'<br>')+'<em>'+o[2]+'</em>'
  $('#linha').textContent=virada?'Daqui, mal se vê o homem.':o[4]
- $('#entrar').href='#'+o[0];$('#entrar').textContent=o[5]
+ palco.classList.toggle('es-paisagem',!!o.ficha)
+ palco.classList.toggle('es-longa',!!o.ficha&&nome(o).length>=16)
+ $('#entrar').href=o.ficha?o.ficha.getAttribute('href'):'#'+o[0];$('#entrar').textContent=o[5]
  $('#agua').hidden=vez!==0||virada;$('#asa').hidden=vez!==0||virada;$('#trocar').hidden=vez!==0
  $('#trocar').textContent=virada?'Voltar à árvore':'Trocar de margem'
  $('#numero').textContent=String(vez+1).padStart(2,'0')+' / '+pontos.length
@@ -136,7 +159,7 @@ const leituraFio=['fio','O fio vermelho','']
 function navegar(){
  if(window.Estante?.destino())return
  if(mapa.open)mapa.close()
- const id=location.hash.slice(1),o=id==='patinho'?patinho:id==='serpente'?serpente:id==='amigos'?amigos:id==='olhos'?olhos:id==='pregao'?pregao:id==='oceano'?oceano:(id==='macbeth'?palcoMac:id==='fio'?leituraFio:id==='sentimentos'?v2:pontos.find(p=>p[0]===id))
+ const id=location.hash.slice(1),o=id==='patinho'?patinho:id==='serpente'?serpente:id==='amigos'?amigos:id==='olhos'?olhos:id==='pregao'?pregao:id==='oceano'?oceano:(id==='macbeth'?palcoMac:id==='fio'?leituraFio:id==='sentimentos'?v2:pontos.find(p=>!p.ficha&&p[0]===id))
  const voltar=!!regresso&&id===regresso
  $('#retomar').hidden=!(voltar&&id==='aurora')
  if(!o){fechar();if(id==='aurora')($('#retomar').hidden?$('#aurora'):$('#retomar')).scrollIntoView();else regresso='';return}

@@ -94,3 +94,11 @@ dialog.es-janela a.es-endereco{display:block;color:#874126;font:.96rem/1.5 ESDM,
   dialog.es-janela .es-cores{gap:.25rem}
 }
 @media print{.es-acoes,.es-caminhos,[data-es-estante],dialog.es-janela{display:none!important}}
+
+/* Preservar a altura já definida acima até a estante ficar disponível. */
+@media screen and (scripting:enabled) and (max-width:42rem){
+  body#topo header nav:has([data-es-estante][hidden]){padding:.55rem 0;column-gap:clamp(.7rem,4.2vw,1.4rem);row-gap:0}
+  body#topo header nav:has([data-es-estante][hidden]) .marca{flex-basis:100%;padding:.2rem 0}
+  body#topo header nav:has([data-es-estante][hidden]) a:not(.marca){font-size:clamp(.89rem,4.1vw,1rem);display:inline-flex;align-items:center;min-height:44px;padding:.4rem 0}
+  body#topo header nav [data-es-estante][hidden]{display:inline-flex!important;visibility:hidden}
+}

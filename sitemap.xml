@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://entresabios.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/cavalo/</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/a-sombra-jung/</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/barco-vazio/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/bom-samaritano/</loc>
@@ -62,15 +62,15 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/dois-monges-e-a-mulher/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/elefante-no-escuro/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/filho-prodigo/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/flecha-envenenada/</loc>
@@ -94,10 +94,9 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/mito-da-caverna/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image>
-      <image:loc>https://entresabios.com/assets/contos/alegoria-da-caverna-piloto.webp</image:loc>
-      <image:caption>Ilustração editorial da Alegoria da Caverna de Platão.</image:caption>
+      <image:loc>https://entresabios.com/margem/arte/caverna/faixa0.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -126,7 +125,31 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/o-espelho-machado/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho2-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho2-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho2-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/espelho2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/onde-estamos-verdadeiramente/</loc>
@@ -154,7 +177,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/contos/sonho-da-borboleta/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/contos/taca-quebrada/</loc>
@@ -378,27 +401,27 @@
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-de-assis-a-carolina/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-de-assis-a-cartomante/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-de-assis-dom-casmurro/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-de-assis-o-enfermeiro/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-de-assis-o-espelho/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-de-assis-um-homem-celebre/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/marco-aurelio-a-videira/</loc>
@@ -514,11 +537,11 @@
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/carl-jung/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/chogyam-trungpa/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/clarice-lispector/</loc>
@@ -526,7 +549,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/dostoievski/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/epicteto/</loc>
@@ -538,7 +561,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/jiddu-krishnamurti/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/lao-tse/</loc>
@@ -546,15 +569,15 @@
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/marco-aurelio/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/nietzsche/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/nisargadatta-maharaj/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/platao/</loc>
@@ -562,7 +585,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/rumi/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/pensadores/schopenhauer/</loc>
@@ -586,7 +609,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/ansiedade/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/autoconhecimento/</loc>
@@ -598,7 +621,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/culpa/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/esperanca/</loc>
@@ -610,7 +633,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/inseguranca/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/luto/</loc>
@@ -618,7 +641,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/medo/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/raiva/</loc>
@@ -630,7 +653,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/solidao/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/sentimentos/tristeza/</loc>
@@ -661,43 +684,217 @@
     <loc>https://entresabios.com/leituras/proust-a-xicara/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
-  <url><loc>https://entresabios.com/autores/</loc>
-    <lastmod>2026-12-27</lastmod></url>
+  <url>
+    <loc>https://entresabios.com/autores/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://entresabios.com/autores/machado-de-assis/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
   <url>
     <loc>https://entresabios.com/contos/a-cartomante/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante2-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante2-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante2-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cartomante2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/a-sexta-noite/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/sexta-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/sexta-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/sexta-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/sexta-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/diante-da-lei/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lei-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lei-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lei-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lei-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/o-enfermeiro/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro2-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro3-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro3-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/enfermeiro2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/o-homem-que-sabia-javanes/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes2-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes2-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes2-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/javanes2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/o-lobo-e-o-cordeiro/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lobo-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lobo-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lobo-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/lobo-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/o-vendedor-de-cabul/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul3-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul2-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul2-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/cabul2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/um-homem-celebre/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre2-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre2-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre2-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/celebre2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/contos/uma-pequena-coisa/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/pequena2-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/pequena2-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/pequena2-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://entresabios.com/contos/gravuras/pequena2-4.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/agostinho-dois-quereres/</loc>
@@ -789,7 +986,7 @@
   </url>
   <url>
     <loc>https://entresabios.com/leituras/machado-reminiscencias/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://entresabios.com/leituras/marco-aurelio-em-voz-alta/</loc>
