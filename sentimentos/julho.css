@@ -1,0 +1,17 @@
+/* O índice usa o papel e a tipografia já presentes nas páginas de leitura. */
+.indice h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.14em}
+.indice h2 a:not(:hover,:focus-visible){text-decoration:none}
+.indice .sumario a{min-height:44px;display:inline-flex;align-items:center}
+.es-acervo .indice ul,.es-acervo .entradas{padding-left:0}
+.es-acervo .indice li,.es-acervo .entradas li{margin:0}
+.es-acervo .indice section p{margin-bottom:0}
+.folha{width:min(88%,43rem);margin:clamp(2.4rem,5vw,5rem) auto 0}
+.folha h1{font-size:clamp(2.65rem,5vw,4.5rem)}
+.entradas{list-style:none;padding:0;margin:1.25rem 0}
+.entradas a,.retorno{min-height:44px;display:inline-flex;align-items:center;padding:.4rem 0}
+[data-trecho]{scroll-margin-top:1rem;padding-top:1.6rem;border-top:1px solid var(--linha)}
+[data-trecho] h2.passagem{font:400 clamp(2rem,4.2vw,3.3rem)/1.08 Fraunces,Georgia,serif;letter-spacing:-.035em;text-transform:none;color:var(--pinheiro);margin:0 0 .4rem}
+[data-trecho] blockquote{margin:0;white-space:pre-line}
+[data-trecho] .retorno{margin-top:.7rem;font-size:.97rem}
+[data-trecho] .margens p{white-space:pre-line}
+@media print{.retorno,.entradas{display:none}}
