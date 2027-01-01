@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Entre Sábios">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://entresabios.com/encontro/","name":"Sentimentos · Encontre uma leitura | Entre Sábios","description":"Escolha até três sentimentos para encontrar uma passagem de literatura ou filosofia. A cena, a voz de quem fala e a fonte acompanham a leitura.","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","@id":"https://entresabios.com/#website","name":"Entre Sábios","url":"https://entresabios.com/"},"publisher":{"@type":"Organization","@id":"https://entresabios.com/#organization","name":"Entre Sábios","url":"https://entresabios.com/sobre/","logo":"https://entresabios.com/edicao/arte/marca.svg"},"dateModified":"2026-12-30"}</script><link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width: 760px)" href="../miniaturas/entrada.avif">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://entresabios.com/encontro/","name":"Sentimentos · Encontre uma leitura | Entre Sábios","description":"Escolha até três sentimentos para encontrar uma passagem de literatura ou filosofia. A cena, a voz de quem fala e a fonte acompanham a leitura.","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","@id":"https://entresabios.com/#website","name":"Entre Sábios","url":"https://entresabios.com/"},"publisher":{"@type":"Organization","@id":"https://entresabios.com/#organization","name":"Entre Sábios","url":"https://entresabios.com/sobre/","logo":"https://entresabios.com/edicao/arte/marca.svg"},"dateModified":"2027-01-01"}</script><link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width: 760px)" href="../miniaturas/entrada.avif">
 <link rel="stylesheet" href="livro.css"><style>#inicio .base{position:static}#lista button{scroll-margin-block:16px}@media(max-width:380px){aside #marca{font-size:19px}aside #atalho{font-size:14px;padding:7px 9px}}</style><meta name="referrer" content="no-referrer">
 <style>:focus-visible{outline:3px solid #ffdb75!important;outline-offset:2px;box-shadow:0 0 0 6px #062d38!important}
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important;transition-duration:0s!important;animation-iteration-count:1!important;animation-duration:.01ms!important}}</style><link rel="stylesheet" href="lume.css?v=mo1"><style>/* Depois de Esperança passar ao uso interno, a sétima opção é Confusão.
@@ -54,7 +54,11 @@
 .recorte{color:var(--pine);line-height:1.6;margin-top:1em}
 .recorte button{font-size:inherit}
 
-#inicio:not([hidden])~#sala:not(:target):not(:has(:target)){display:none}</style><link rel="icon" href="../edicao/arte/marca.svg"><link rel="stylesheet" href="../edicao/estante.css"></head>
+#inicio:not([hidden])~#sala:not(:target):not(:has(:target)){display:none}</style><link rel="icon" href="../edicao/arte/marca.svg"><link rel="stylesheet" href="../edicao/estante.css"><style>#leitura .navegar-leitura{display:flex;align-items:center;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap;margin:0 0 1.15rem}
+#leitura .navegar-leitura .voltar,#leitura #outra-topo{display:inline-flex;align-items:center;min-height:44px;font:inherit;font-size:1rem;padding:.25rem 0;margin:0}
+#leitura #outra-topo{margin-left:auto}
+#leitura .pagina h1{overflow-wrap:anywhere;text-wrap:balance}
+</style></head>
 <body>
 <aside><a id="marca" href="#inicio"><span>✳</span> Entre Sábios</a>
 <a id="atalho" href="#sala">Eu Sou Aquilo</a><a id="convite" href="#sala"><img src="../miniaturas/aquilo.webp" width="336" height="224" fetchpriority="low" alt=""><span><small>Sala de leitura</small><b>Eu Sou Aquilo</b>Nisargadatta Maharaj</span><i aria-hidden="true">✧</i></a></aside>
@@ -94,9 +98,9 @@
 
 
 <a href="#sala" class="mobile"><img src="../miniaturas/aquilo.webp" width="336" height="224" fetchpriority="low" alt=""><span><small>Sala de leitura</small><b>Eu Sou Aquilo</b>Nisargadatta Maharaj</span></a>
-<p class="indice"><a target="_parent" href="../sentimentos/">As 49 leituras por sentimento →</a></p>
+<p class="indice"><a target="_parent" href="../sentimentos/">As 159 leituras por sentimento →</a></p>
 <details><summary>Como escolhemos as leituras?</summary>
-<p>O primeiro sentimento guia a escolha. Se você marcar outros, procuramos uma leitura ligada a todos eles. Medo seguido de Insegurança e Insegurança seguida de Medo podem levar a cenas diferentes. Depois da primeira escolha, a ordem das outras duas é livre. Se não encontrarmos uma passagem para o conjunto, às vezes será possível ler por uma parte dele. Você decide.</p><p>Quando há mais de uma possibilidade, procure “Outra leitura” ao fim da página. Para variar as passagens, lembramos o que apareceu até você recarregar a página ou tocar em “Esquecer escolhas”.</p><button class="texto" id="esquece">Esquecer escolhas</button></details><div class="es-caminhos"><a href="#salvas" data-es-estante hidden>Leituras salvas</a><a href="../privacidade/" target="_blank" rel="noopener noreferrer">Privacidade ↗</a></div>
+<p>O primeiro sentimento guia a escolha. Se você marcar outros, procuramos uma leitura ligada a todos eles. Medo seguido de Insegurança e Insegurança seguida de Medo podem levar a cenas diferentes. Depois da primeira escolha, a ordem das outras duas é livre. Se não encontrarmos uma passagem para o conjunto, às vezes será possível ler por uma parte dele. Você decide.</p><p>Quando houver mais de uma possibilidade, use “Outra leitura” acima ou abaixo do texto. Para evitar repetições entre visitas, este navegador guarda a ordem das passagens exibidas, sem registrar os sentimentos escolhidos. “Esquecer escolhas” apaga essa sequência e mantém a estante.</p><button class="texto" id="esquece">Esquecer escolhas</button></details><div class="es-caminhos"><a href="#salvas" data-es-estante hidden>Leituras salvas</a><a href="../privacidade/" target="_blank" rel="noopener noreferrer">Privacidade ↗</a></div>
 </section>
 <section id="leitura" hidden></section>
 <section id="sala">
@@ -159,4 +163,4 @@
 
 
 <script src="v2/js/core/matching.js"></script>
-<script src="ponte.js?v=julho-49"></script><script src="lume.js"></script><script src="leituras.js"></script><script src="../edicao/estante.js?v=julho-49"></script><script src="encontro.js?v=julho-49"></script></body></html>
+<script src="ponte.js?v=leituras-003"></script><script src="lume.js"></script><script src="leituras.js"></script><script src="../edicao/estante.js?v=leituras-003"></script><script src="encontro.js?v=leituras-003"></script></body></html>

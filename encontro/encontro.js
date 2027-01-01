@@ -95,19 +95,18 @@ document.querySelectorAll('a[href="#sala"]').forEach(a=>a.onclick=sala)
 el('limpa').onclick=()=>{ids=[];atualizar()}
 el('esquece').onclick=()=>{apagar();history.replaceState(null,'','#inicio');leu=false;el('leitura').replaceChildren();el('limpa').click();el('estado').textContent='Escolhas e leituras esquecidas.';scrollTo(0,0)}
 const paginasDeLeitura=Object.fromEntries(colecao.map(c=>[c.id,'../'+c.caminho]))
-const porEscolha=Object.fromEntries(colecao.filter(c=>[
- 'v2-rai-004-melville','v2-aut-004-nietzsche','v2-cul-004-shakespeare',
- 'v2-amo-004-woolf','v2-sau-004-proust','v2-fdp-004-george-eliot'
-].includes(c.id)).map(c=>[c.primaryFeeling,c]))
+const porEscolha=Object.fromEntries(colecao.filter(c=>c.convite).map(c=>[c.primaryFeeling,c]))
 function ler(rota=ids,livre=null,primeira=null){
  const parcial=rota.length<ids.length
  const nomes=r=>r.map(id=>labels[id]).join(' e ')
  const caminhos=!livre&&!primeira?recortes(ids):[]
 
  if(!ids.length)return
- const area=el('leitura'), resultado=livre?{content:livre,alternativas:0,motivo:livre.motivo}:(primeira||passagem(rota,ids)), c=resultado?.content
+ const area=el('leitura'), resultado=livre?{content:livre,alternativas:primeira.alternativas,motivo:livre.motivo}:(primeira||passagem(rota,ids)), c=resultado?.content
  const marca=ids.map(id=>esc(labels[id])).join(' · ')
- let html='<a href="#inicio" class="voltar">Escolher sentimentos</a><small>'+marca+'</small>'
+ const troca=resultado?.alternativas>1
+ let html='<div class="navegar-leitura"><a href="#inicio" class="voltar">Escolher sentimentos</a>'+
+  (troca?'<button id="outra-topo" class="texto" type="button">Outra leitura</button>':'')+'</div><small>'+marca+'</small>'
  if(c){
   if(parcial)html+='<p class="recorte">Esta leitura vem de '+esc(nomes(rota))+'. <button class="texto" id="retomar">Voltar à escolha completa</button></p>'
   html+='<article class="rainha pagina"><h1>'+esc(c.titulo)+'</h1><small>'+esc(c.rubrica)+'</small>'+
@@ -116,7 +115,7 @@ function ler(rota=ids,livre=null,primeira=null){
   if(c.abrirNota)html+=sec(c.abrirNota,'<div data-nosnippet><small>Depois · resumo do Entre Sábios</small>'+texto(c.nota)+'</div>')
   html+=sec('Uma leitura possível · Entre Sábios',c.olhar&&texto(c.olhar))+sec('Uma pergunta',c.pergunta&&texto(c.pergunta))+
    sec('Obra e fonte',texto(c.fonte)+c.links.map(([t,u])=>'<p>'+link(u,t)+'</p>').join(''))+
-   sec('Como chegou até aqui?',livre?texto('Você escolheu continuar a leitura de '+nomes(rota)+' com esta obra.'):texto(resultado.motivo)+texto('Na seleção de '+nomes(rota)+', '+(resultado.alternativas>1?'há outras leituras. Damos preferência às que ainda não apareceram nesta visita.':'esta é a única leitura por enquanto.')))
+   sec('Como chegou até aqui?',livre?texto('Você escolheu continuar a leitura de '+nomes(rota)+' com esta obra.'):texto(resultado.motivo)+texto('Na seleção de '+nomes(rota)+', '+(resultado.alternativas>1?'há outras leituras. Damos preferência às que ainda não apareceram neste navegador.':'esta é a única leitura por enquanto.')))
  }else{
   html+='<article class="rainha pagina"><h1>Por enquanto</h1>'+texto('Ainda não temos uma leitura para '+(ids.length>1?'essa combinação.':'esse sentimento.'))+
    (caminhos.length?texto('Se quiser, pode ler por uma parte do que escolheu. Sua escolha continua a mesma.')+
@@ -127,26 +126,26 @@ function ler(rota=ids,livre=null,primeira=null){
  }
  // Um convite só depois da passagem integral e só para a escolha singular.
  const extra=ids.length===1 && c && !parcial && !livre && porEscolha[ids[0]]
- if(extra&&extra.id!==c.id&&fila(rota,ids,1).some(x=>x.content.id===extra.id)){
+ if(extra&&!recentes.includes(extra.id)&&extra.id!==c.id&&fila(rota,ids,1).some(x=>x.content.id===extra.id)){
   html+='<div class="obra"><small>Se quiser continuar</small><button class="texto" id="ir-obra">'+esc(extra.titulo)+' · '+esc(extra.autor)+' →</button></div>'
  }
  if(livre)html+='<p><button class="texto" id="voltar-obra">← Voltar a '+esc(primeira.content.titulo)+'</button></p>'
  if(c)html+='<p class="indice"><a href="'+esc(paginasDeLeitura[c.id])+'" target="_blank" rel="noopener noreferrer">Abrir esta leitura em outra aba ↗</a></p>'
  if(c && ids.length===1 && !parcial && !livre)html+='<p class="indice">'+link('../sentimentos/#'+ids[0],'Todas as leituras de '+labels[ids[0]]+' ↗')+'</p>'
- if(resultado?.alternativas>1)html+='<div class="acoes"><button id="outra" class="forte">Outra leitura</button></div>'
+ if(troca)html+='<div class="acoes"><button id="outra" class="forte">Outra leitura</button></div>'
  area.innerHTML=html+'<div class="acoes"><a href="#inicio">Mudar a escolha</a></div>'
  if(el('ir-obra'))el('ir-obra').onclick=()=>{lembrar(extra.id);ler(rota,extra,resultado)}
  if(livre)el('voltar-obra').onclick=()=>{
   ler(rota,null,primeira)
-  const b=el('ir-obra')
+  const b=el('ir-obra')||el('outra-topo')
   if(b){b.focus({preventScroll:true});b.scrollIntoView({block:'center'})}
  }
  if(c){if(c.comentada)area.querySelector('details').open=true;area.querySelector('article').dataset.trecho=c.id;window.Estante?.acoes(area.querySelector('article'),c.chave)}
  area.querySelectorAll('[data-recorte]').forEach(b=>b.onclick=()=>ler(caminhos[Number(b.dataset.recorte)]))
  if(parcial&&c)el('retomar').onclick=()=>ler()
- if(resultado?.alternativas>1){
+ if(troca){
   const escolha=ids.slice()
-  el('outra').onclick=()=>{ids=escolha.slice();atualizar();ler(rota)}
+  el('outra-topo').onclick=el('outra').onclick=()=>{ids=escolha.slice();atualizar();ler(rota)}
  }
  leu=true;origemY=0
  if(location.hash!=='#passagem')history.pushState(null,'','#passagem')
@@ -182,6 +181,7 @@ function paginaDaRainha(c){
 }
 
 el('ler').onclick=()=>{percursos.clear();ler()}
+window.addEventListener('pageshow',ev=>{if(ev.persisted)sincronizarOrdem()})
 atualizar();navegar()
 if(entradaEmFoco&&!el('inicio').hidden)
  focos.find(b=>b.dataset.sentimento===entradaEmFoco)?.focus()

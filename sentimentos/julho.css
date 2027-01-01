@@ -15,3 +15,5 @@
 [data-trecho] .retorno{margin-top:.7rem;font-size:.97rem}
 [data-trecho] .margens p{white-space:pre-line}
 @media print{.retorno,.entradas{display:none}}
+
+.anterior>article:not(:target){display:none}
