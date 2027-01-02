@@ -1,0 +1,66 @@
+/* Mantém o papel, os tipos e as proporções de Leituras. */
+.alfabeto [hidden],.semana [hidden]{display:none!important}
+.alfabeto .entrada>div,.semana .entrada>div,.semana section>*,.alfabeto section>*{min-width:0}
+.alfabeto .entrada p:not(.grupo){max-width:40ch;margin:1.1rem 0}
+#pesquisa label{display:block;font-size:1rem;color:var(--pinheiro)}
+.campo{display:flex;gap:1rem;align-items:baseline;border-bottom:1px solid var(--barro)}
+.campo input,.campo button{min-height:2.85rem;border:0;background:none;color:var(--pinheiro);font:inherit;padding:.35rem 0}
+.campo input{flex:1;min-width:0}
+.campo input::placeholder{color:var(--nevoa);opacity:1}
+.campo button{flex:none;white-space:nowrap;cursor:pointer;text-decoration:underline;color:var(--barro);text-underline-offset:.25em;font-size:.96rem}
+.campo button:disabled{color:var(--nevoa);text-decoration:none;cursor:auto}
+#contagem{min-height:1.7em;margin:.35rem 0 0;font-size:.94rem;color:var(--nevoa)}
+.alfabeto li a+a{padding-top:0;font:1rem/1.5 DM,sans-serif;color:var(--barro)}
+.alfabeto section,.semana section{scroll-margin-top:1rem}
+.alfabeto li a+a span{color:inherit}
+.alfabeto li[data-tipo="autor"] a{color:var(--barro)}
+.voltar{display:flex;flex-wrap:wrap;gap:.35rem .7rem;margin:2rem auto;color:var(--nevoa);font-size:.95rem}
+.outras-portas{display:flex;justify-content:center;gap:0 1.4rem;flex-wrap:wrap;margin:1.6rem auto 2.7rem;width:var(--medida);font-size:1rem}
+.outras-portas a,.variantes a{display:inline-flex;align-items:center;min-height:44px}
+.guia{width:min(90%,46rem);margin:0 auto 2rem}
+.guia h1{margin:0;font-size:clamp(2.8rem,6vw,5.1rem)}
+.guia .grupo{margin:3.5rem 0 .8rem}
+.guia h1 em{color:var(--barro)}
+.guia .abertura{font:clamp(1.18rem,2vw,1.36rem)/1.65 Lora,Georgia,serif;margin:1.6rem 0 2.9rem}
+.guia section{padding:2.05rem 0;border-top:1px solid var(--linha)}
+.guia section h2,#hoje h2{font:400 clamp(1.65rem,3.6vw,2.18rem)/1.13 Fraunces,Georgia,serif;letter-spacing:-.024em;margin:.2em 0 .5em;color:var(--pinheiro)}
+.guia section p{margin:.6rem 0 .9rem}
+.guia aside{width:100%;margin:1rem 0 2.5rem}
+.ir-cena{display:inline-block;font:1.36rem/1.5 Fraunces,Georgia,serif;min-height:44px;padding:.3rem 0}
+.ir-cena span,.variantes a{font:1rem/1.5 DM,sans-serif;color:var(--nevoa)}
+.variantes{display:flex;flex-wrap:wrap;gap:0 1.4rem}
+.semana .voltar{margin-bottom:0}
+.semana #hoje{padding:clamp(1.3rem,3vw,2.4rem);background:#f2ead6;align-items:center;gap:1rem 6%}
+.semana section p.grupo{margin-top:0;color:var(--barro)}
+#hoje .ir-cena{display:block;text-decoration:none}
+#hoje .ir-cena strong{font:400 clamp(1.5rem,3.8vw,2rem)/1.15 Fraunces,Georgia,serif;text-decoration:underline;text-decoration-thickness:1px}
+#hoje .ir-cena span{display:block;margin:.65rem 0}
+#hoje .outra-semana{display:inline-block;line-height:2.75rem;font-size:.98rem}
+.semana li a[aria-current]{color:var(--barro);text-decoration:underline}
+@media(max-width:800px){
+ .guia .grupo{margin-top:2rem}
+ .voltar{margin-top:1.4rem;font-size:.9rem;column-gap:.46rem}
+ .alfabeto .entrada{gap:.5rem}
+ .alfabeto.filtrando .entrada{padding-bottom:1.15rem}
+ .alfabeto.filtrando .entrada picture{display:none}
+ .alfabeto.poucos section{padding:1.2rem 0}
+ .alfabeto.poucos h2{font-size:1.8rem}
+}
+@media(max-width:520px){
+ .ir-cena span{display:block;margin-top:.23rem}
+ .alfabeto li a+a{min-height:44px;padding-bottom:1rem}
+ .alfabeto li a+a span{display:inline}
+ .alfabeto li a+a span::before{content:"· "}
+}
+@media print{#pesquisa,.outras-portas{display:none}}
+
+main article .afins{display:flex;align-items:baseline;flex-wrap:wrap;margin:1.15rem 0 0;padding:0;gap:0 1.25rem}
+main article .afins a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 0;font:1rem/1.5 DM,sans-serif;color:var(--barro)}
+.folha p.apresentacao{margin:1.05rem 0 1.3rem;font:1.11rem/1.63 DM,sans-serif;color:var(--nevoa);max-width:64ch}
+@media print{main article .afins{display:none}}
+@media (scripting:enabled){
+ .alfabeto #pesquisa[hidden]{display:block!important;visibility:hidden}
+ .semana #hoje[hidden]{display:grid!important;visibility:hidden;min-height:12rem}
+}
+
+@media(min-width:521px){.guia .ir-cena span::before{content:"· "}}
